@@ -1,10 +1,14 @@
 """Popüler ABD hisseleri için ücretsiz haber akışlarını (Yahoo Finance RSS, Google News RSS)
 ve SEC EDGAR resmi dosyalarını toplayıp news.json'a yazar."""
+import gzip
+import html
 import json
 import re
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
+import random
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -27,18 +31,69 @@ NAMES = {
     "UNH": "UnitedHealth", "V": "Visa", "VRT": "Vertiv", "WMT": "Walmart", "XOM": "Exxon Mobil",
     "XYL": "Xylem",
 }
+# SEC CIK numaraları (her çalıştırmada SEC'in döndürdüğü ticker ile doğrulanır)
+CIKS = {
+    "AAPL": 320193, "ADBE": 796343, "AMD": 2488, "AMZN": 1018724, "ASML": 937966, "AVGO": 1730168,
+    "CAT": 18230, "CDNS": 813672, "COST": 909832, "CRM": 1108524, "ETN": 1551182, "GE": 40545,
+    "GOOGL": 1652044, "HD": 354950, "INTC": 50863, "ISRG": 1035267, "JPM": 19617, "KO": 21344,
+    "LLY": 59478, "MA": 1141391, "META": 1326801, "MSFT": 789019, "NFLX": 1065280, "NVDA": 1045810,
+    "ORCL": 1341439, "PEP": 77476, "SNPS": 883241, "TMO": 97745, "TSLA": 1318605, "TSM": 1046179,
+    "UNH": 731766, "V": 1403161, "VRT": 1674101, "WMT": 104169, "XOM": 34088, "XYL": 1524472,
+}
+# Haberin gerçekten o şirketle ilgili olduğunu anlamak için başlık/özette aranan adlar
+EXTRA_ALIASES = {
+    "GOOGL": ["google", "alphabet", "youtube", "waymo"], "AMZN": ["amazon", "aws"],
+    "TSM": ["tsmc", "taiwan semiconductor"], "CDNS": ["cadence"], "ISRG": ["intuitive", "da vinci"],
+    "TMO": ["thermo fisher"], "META": ["meta", "facebook", "instagram"], "JPM": ["jpmorgan", "jp morgan"],
+    "XOM": ["exxon"], "GE": ["ge aerospace"], "HD": ["home depot"], "KO": ["coca-cola", "coca cola"],
+    "LLY": ["eli lilly", "lilly"], "UNH": ["unitedhealth"], "V": ["visa"], "MA": ["mastercard"],
+}
+MARKET_SPAM = re.compile(r"\b(market (size|share|report|forecast|analysis|outlook|research|assessment)|cagr|forecast to grow|market worth|industry report|seminar|webinar)\b", re.I)
+
+
+def aliases(sym):
+    base = [NAMES.get(sym, sym).lower(), NAMES.get(sym, sym).split()[0].lower()]
+    return [a for a in dict.fromkeys(base + EXTRA_ALIASES.get(sym, [])) if len(a) >= 3]
+
+
+def relevant(sym, item):
+    text = (item["title"] + " " + item.get("summary", "")).lower()
+    if MARKET_SPAM.search(item["title"]):
+        return False
+    if item.get("feed") == "press":
+        # Basın bülteni: başlık şirket adıyla başlamalı (şirketin kendi açıklaması)
+        t = item["title"].lower()
+        return any(t.startswith(a) for a in aliases(sym))
+    return any(re.search(r"\b" + re.escape(a) + r"\b", text) for a in aliases(sym)) or (len(sym) >= 3 and sym.lower() in re.findall(r"[a-z]+", text))
+
+
 SEC_FORMS = {"8-K", "10-Q", "10-K", "6-K", "20-F", "4", "SC 13D", "SC 13G", "S-3", "424B2", "DEF 14A", "NT 10-Q", "NT 10-K"}
 UA_WEB = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-UA_SEC = "market-data bot birelliselami@users.noreply.github.com"
+UA_SEC = "MarketData Personal Research birelliselami@users.noreply.github.com"
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(hours=48)
 MAX_PER_SYMBOL = 20
 
 
-def get(url, ua=UA_WEB, timeout=20):
-    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Encoding": "identity"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+def get(url, ua=UA_WEB, timeout=20, tries=4):
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Encoding": "gzip", "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    data = gzip.decompress(data)
+                return data
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in (429, 500, 502, 503, 504):
+                raise
+            time.sleep(2 * (i + 1) + random.random())
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(1 + i)
+    raise last
 
 
 def iso(dt):
@@ -49,7 +104,7 @@ def parse_rss(raw, source_default):
     items = []
     root = ET.fromstring(raw)
     for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
+        title = html.unescape((it.findtext("title") or "").strip())
         link = (it.findtext("link") or "").strip()
         pub = it.findtext("pubDate")
         src = it.find("source")
@@ -60,7 +115,8 @@ def parse_rss(raw, source_default):
             dt = None
         if not title or dt is None or dt < CUTOFF:
             continue
-        desc = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+        desc = html.unescape(desc).replace("\xa0", " ")
         desc = re.sub(r"\s+", " ", desc).strip()[:300]
         items.append({"time_utc": iso(dt), "title": title, "source": source, "url": link, "summary": desc})
     return items
@@ -101,23 +157,27 @@ def seekingalpha(sym):
 
 def tier(item):
     s = (item.get("source") or "").lower()
-    if any(k in s for k in PR_SOURCES) or item.get("feed") == "press":
+    if any(k in s for k in PR_SOURCES):
         return 1
     if any(k in s for k in TOP_SOURCES):
         return 2
     return 3
 
 
-def sec_filings(cik_map):
+def sec_filings(errors):
     out = {}
     for sym in SYMBOLS:
-        cik = cik_map.get(sym)
+        cik = CIKS.get(sym)
         if not cik:
             continue
         try:
             data = json.loads(get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json", ua=UA_SEC))
         except Exception as e:  # noqa: BLE001
-            out[sym] = [{"error": str(e)[:120]}]
+            errors.setdefault(sym, []).append(f"sec: {str(e)[:100]}")
+            time.sleep(0.3)
+            continue
+        if sym not in [t.upper() for t in data.get("tickers", [])]:
+            errors.setdefault(sym, []).append(f"sec: CIK {cik} ticker uyuşmadı {data.get('tickers')}")
             continue
         rec = data.get("filings", {}).get("recent", {})
         rows = []
@@ -152,7 +212,8 @@ def main():
                 got = fn(sym)
                 for it in got:
                     it["feed"] = fn.__name__
-                items += got
+                items += [it for it in got if relevant(sym, it)]
+                time.sleep(0.4 + random.random() * 0.4)
             except Exception as e:  # noqa: BLE001
                 errs.append(f"{fn.__name__}: {str(e)[:100]}")
         seen, uniq = set(), []
@@ -169,18 +230,13 @@ def main():
         rest = [x for x in uniq if x["tier"] == 3][: max(0, MAX_PER_SYMBOL - len(top))]
         return sym, sorted(top + rest, key=lambda x: x["time_utc"], reverse=True), errs
 
-    with ThreadPoolExecutor(max_workers=4) as ex:
+    with ThreadPoolExecutor(max_workers=2) as ex:
         for sym, items, errs in ex.map(work, SYMBOLS):
             news[sym] = items
             if errs:
                 errors[sym] = errs
 
-    try:
-        tick = json.loads(get("https://www.sec.gov/files/company_tickers.json", ua=UA_SEC))
-        cik_map = {v["ticker"].upper(): int(v["cik_str"]) for v in tick.values()}
-        filings = sec_filings(cik_map)
-    except Exception as e:  # noqa: BLE001
-        filings, errors["SEC"] = {}, [str(e)[:200]]
+    filings = sec_filings(errors)
 
     out = {
         "fetched_at_utc": iso(NOW),
