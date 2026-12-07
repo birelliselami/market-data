@@ -1,0 +1,29 @@
+name: Hisse fiyatlari
+
+on:
+  schedule:
+    # ABD seansi (yaz/kis saatini kapsayacak sekilde) hafta ici her 15 dakikada
+    - cron: "*/15 13-21 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fiyatlari cek
+        run: python scripts/fetch_prices.py
+      - name: Kaydet
+        run: |
+          git config user.name "fiyat-bot"
+          git config user.email "fiyat-bot@users.noreply.github.com"
+          git add prices.json
+          git diff --cached --quiet || git commit -m "Fiyat guncellemesi $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
