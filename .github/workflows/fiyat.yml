@@ -1,42 +1,36 @@
-name: Hisse fiyatlari
+name: Fiyatlar
 
 on:
   schedule:
     # ABD seansi (yaz/kis saatini kapsayacak sekilde) hafta ici her 15 dakikada
     - cron: "*/15 13-21 * * 1-5"
-    # Seans disi haber/SEC takibi: hafta ici gece ve sabah saatlik
-    - cron: "0 0-12,22-23 * * 1-5"
-    # Hafta sonu haber/SEC takibi: 3 saatte bir
-    - cron: "0 */3 * * 0,6"
   workflow_dispatch: {}
 
 permissions:
   contents: write
 
 concurrency:
-  group: market-data
+  group: prices
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  prices:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Fiyatlari cek
-        continue-on-error: true
+        timeout-minutes: 2
         run: python scripts/fetch_prices.py
-      - name: Haberleri ve SEC dosyalarini cek
-        continue-on-error: true
-        run: python scripts/fetch_news.py
       - name: Kaydet
         run: |
           git config user.name "fiyat-bot"
           git config user.email "fiyat-bot@users.noreply.github.com"
-          for f in prices.json news.json; do if [ -f "$f" ]; then git add "$f"; fi; done
-          git diff --cached --quiet || git commit -m "Guncelleme $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase -q || true
-          git push
+          git add prices.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Fiyat $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
