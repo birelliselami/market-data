@@ -1,0 +1,116 @@
+{
+  "fetched_at_utc": "2026-12-07T16:40:44Z",
+  "source": "TradingView scanner (ücretsiz, genelde 15 dk gecikmeli)",
+  "prices": {
+    "NVDA": {
+      "close": 130.805,
+      "change": -5.766875585332466,
+      "change_abs": -8.004999999999995,
+      "high": 132.46,
+      "low": 126.54,
+      "open": 129.68,
+      "volume": 175140353,
+      "update_mode": "delayed_streaming_900"
+    },
+    "AVGO": {
+      "close": 308.8412,
+      "change": -2.629043445362252,
+      "change_abs": -8.338799999999992,
+      "high": 311.495,
+      "low": 300.75,
+      "open": 306.625,
+      "volume": 7709169,
+      "update_mode": "delayed_streaming_900"
+    },
+    "TSM": {
+      "close": 342.63,
+      "change": -4.402778940319753,
+      "change_abs": -15.78000000000003,
+      "high": 346.25,
+      "low": 337.6702,
+      "open": 342.97,
+      "volume": 7031200,
+      "update_mode": "delayed_streaming_900"
+    },
+    "GOOGL": {
+      "close": 289.225,
+      "change": 1.3437751848348003,
+      "change_abs": 3.8350000000000364,
+      "high": 291.76,
+      "low": 287.37,
+      "open": 290.52,
+      "volume": 10154163,
+      "update_mode": "delayed_streaming_900"
+    },
+    "AMZN": {
+      "close": 255.69,
+      "change": 0.45968882602545474,
+      "change_abs": 1.1699999999999875,
+      "high": 257.85,
+      "low": 254.7,
+      "open": 255.83,
+      "volume": 10600084,
+      "update_mode": "delayed_streaming_900"
+    },
+    "CDNS": {
+      "close": 287.14,
+      "change": -1.8727359715672263,
+      "change_abs": -5.480000000000018,
+      "high": 293.93,
+      "low": 285.55,
+      "open": 289.15,
+      "volume": 559163,
+      "update_mode": "delayed_streaming_900"
+    },
+    "ISRG": {
+      "close": 417.26,
+      "change": -1.0364537627777919,
+      "change_abs": -4.3700000000000045,
+      "high": 423.9498,
+      "low": 414.83,
+      "open": 420.2596,
+      "volume": 510138,
+      "update_mode": "delayed_streaming_900"
+    },
+    "XYL": {
+      "close": 100.06,
+      "change": -0.3088572282554571,
+      "change_abs": -0.3100000000000023,
+      "high": 101,
+      "low": 99.31,
+      "open": 100.5,
+      "volume": 326242,
+      "update_mode": "delayed_streaming_900"
+    },
+    "TMO": {
+      "close": 707.53,
+      "change": 0.2280711695376266,
+      "change_abs": 1.6100000000000136,
+      "high": 711.275,
+      "low": 697.02,
+      "open": 702.02,
+      "volume": 330168,
+      "update_mode": "delayed_streaming_900"
+    },
+    "ETN": {
+      "close": 330.225,
+      "change": -3.6626991072991277,
+      "change_abs": -12.55499999999995,
+      "high": 335,
+      "low": 327.6051,
+      "open": 331.05,
+      "volume": 668606,
+      "update_mode": "delayed_streaming_900"
+    },
+    "VRT": {
+      "close": 176.42,
+      "change": -7.893912498694792,
+      "change_abs": -15.120000000000005,
+      "high": 182.2798,
+      "low": 175.65,
+      "open": 177.15,
+      "volume": 2675796,
+      "update_mode": "delayed_streaming_900"
+    }
+  }
+}
