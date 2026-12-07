@@ -73,9 +73,14 @@ UA_SEC = "MarketData Personal Research birelliselami@users.noreply.github.com"
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(hours=48)
 MAX_PER_SYMBOL = 20
+START = time.monotonic()
+NEWS_BUDGET_S = 210   # haber akışları için en fazla süre (sn)
+SEC_BUDGET_S = 90     # SEC için ek süre (sn)
+FEED_429 = {}         # kaynak bazında hız sınırı sayacı
+FEED_DISABLED = set()
 
 
-def get(url, ua=UA_WEB, timeout=20, tries=4):
+def get(url, ua=UA_WEB, timeout=12, tries=2, feed=None):
     last = None
     for i in range(tries):
         try:
@@ -87,12 +92,17 @@ def get(url, ua=UA_WEB, timeout=20, tries=4):
                 return data
         except urllib.error.HTTPError as e:
             last = e
+            if e.code == 429 and feed:
+                FEED_429[feed] = FEED_429.get(feed, 0) + 1
+                if FEED_429[feed] >= (8 if feed == "google" else 3):
+                    FEED_DISABLED.add(feed)  # bu çalıştırmada bu kaynağı bırak
+                    break
             if e.code not in (429, 500, 502, 503, 504):
                 raise
-            time.sleep(2 * (i + 1) + random.random())
+            time.sleep(2 + random.random())
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(1 + i)
+            time.sleep(1)
     raise last
 
 
@@ -124,7 +134,7 @@ def parse_rss(raw, source_default):
 
 def yahoo(sym):
     url = f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={sym}&region=US&lang=en-US"
-    return parse_rss(get(url), "Yahoo Finance")
+    return parse_rss(get(url, feed="yahoo"), "Yahoo Finance")
 
 
 TIER1_SITES = "site:reuters.com OR site:bloomberg.com OR site:wsj.com OR site:ft.com OR site:cnbc.com OR site:apnews.com OR site:barrons.com OR site:marketwatch.com"
@@ -136,7 +146,7 @@ PR_SOURCES = ("business wire", "pr newswire", "globenewswire", "prnewswire")
 
 def gnews(query, label):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
-    return parse_rss(get(url), label)
+    return parse_rss(get(url, feed="google"), label)
 
 
 def google(sym):
@@ -152,7 +162,7 @@ def press(sym):
 
 
 def seekingalpha(sym):
-    return parse_rss(get(f"https://seekingalpha.com/api/sa/combined/{sym}.xml"), "Seeking Alpha")
+    return parse_rss(get(f"https://seekingalpha.com/api/sa/combined/{sym}.xml", feed="seekingalpha"), "Seeking Alpha")
 
 
 def tier(item):
@@ -166,14 +176,21 @@ def tier(item):
 
 def sec_filings(errors):
     out = {}
+    sec_start = time.monotonic()
+    blocked = 0
     for sym in SYMBOLS:
         cik = CIKS.get(sym)
         if not cik:
             continue
+        if time.monotonic() - sec_start > SEC_BUDGET_S or blocked >= 3:
+            errors.setdefault("SEC", ["süre doldu ya da SEC erişimi engelledi; kalan şirketler atlandı"])
+            break
         try:
             data = json.loads(get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json", ua=UA_SEC))
         except Exception as e:  # noqa: BLE001
             errors.setdefault(sym, []).append(f"sec: {str(e)[:100]}")
+            if isinstance(e, urllib.error.HTTPError) and e.code in (403, 429):
+                blocked += 1
             time.sleep(0.3)
             continue
         if sym not in [t.upper() for t in data.get("tickers", [])]:
@@ -207,7 +224,13 @@ def main():
 
     def work(sym):
         items, errs = [], []
-        for fn in (yahoo, google, google_top, press, seekingalpha):
+        for fn in (press, google_top, google, yahoo, seekingalpha):
+            fkey = "google" if fn in (google, google_top, press) else fn.__name__
+            if fkey in FEED_DISABLED:
+                continue
+            if time.monotonic() - START > NEWS_BUDGET_S:
+                errs.append("süre doldu, kalan kaynaklar atlandı")
+                break
             try:
                 got = fn(sym)
                 for it in got:
@@ -246,6 +269,8 @@ def main():
         "news": news,
         "sec_filings": filings,
         "errors": errors,
+        "disabled_feeds": sorted(FEED_DISABLED),
+        "runtime_s": round(time.monotonic() - START, 1),
     }
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
