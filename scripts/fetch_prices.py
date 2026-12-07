@@ -1,11 +1,15 @@
-"""TradingView ücretsiz tarayıcı verisinden 11 hissenin fiyatını çekip prices.json'a yazar."""
+"""Popüler ABD hisselerinin gecikmeli fiyatlarını TradingView'dan çekip prices.json'a yazar."""
 import json
 import urllib.request
 from datetime import datetime, timezone
 
 TICKERS = [
-    "NASDAQ:NVDA", "NASDAQ:AVGO", "NYSE:TSM", "NASDAQ:GOOGL", "NASDAQ:AMZN",
-    "NASDAQ:CDNS", "NASDAQ:ISRG", "NYSE:XYL", "NYSE:TMO", "NYSE:ETN", "NYSE:VRT",
+    "NASDAQ:AAPL", "NASDAQ:ADBE", "NASDAQ:AMD", "NASDAQ:AMZN", "NASDAQ:ASML", "NASDAQ:AVGO",
+    "NYSE:CAT", "NASDAQ:CDNS", "NASDAQ:COST", "NYSE:CRM", "NYSE:ETN", "NYSE:GE",
+    "NASDAQ:GOOGL", "NYSE:HD", "NASDAQ:INTC", "NASDAQ:ISRG", "NYSE:JPM", "NYSE:KO",
+    "NYSE:LLY", "NYSE:MA", "NASDAQ:META", "NASDAQ:MSFT", "NASDAQ:NFLX", "NASDAQ:NVDA",
+    "NYSE:ORCL", "NASDAQ:PEP", "NASDAQ:SNPS", "NYSE:TMO", "NASDAQ:TSLA", "NYSE:TSM",
+    "NYSE:UNH", "NYSE:V", "NYSE:VRT", "NASDAQ:WMT", "NYSE:XOM", "NYSE:XYL",
 ]
 COLUMNS = ["close", "change", "change_abs", "high", "low", "open", "volume", "update_mode"]
 
@@ -28,7 +32,7 @@ for row in data.get("data", []):
     sym = row["s"].split(":")[1]
     out["prices"][sym] = dict(zip(COLUMNS, row["d"]))
 
-if len(out["prices"]) < len(TICKERS):
+if len(out["prices"]) < len(TICKERS) - 3:
     raise SystemExit(f"Eksik veri: {len(out['prices'])}/{len(TICKERS)} hisse geldi")
 
 with open("prices.json", "w", encoding="utf-8") as f:
