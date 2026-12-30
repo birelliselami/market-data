@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-30T04:57:53Z",
+ "fetched_at_utc": "2026-12-30T05:54:48Z",
  "window": "haberler son 48 saat, SEC dosyaları son 7 gün",
  "sources": [
   "SEC EDGAR (resmi)",
@@ -16,6 +16,15 @@
  },
  "news": {
   "AAPL": [
+   {
+    "time_utc": "2026-12-30T04:39:25Z",
+    "title": "Apple hisseleri 2027 öncesi risklerle karşı karşıya - Borsatek",
+    "source": "Borsatek",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQYzAtSFdRUXdUNUxpQ25qQnpnaXRJWkNuV0l2OWs3enVTZGRHNjJadW1kS0JuVlBHUFp1ejRHbndSaDhNblpHd0xIWmZ1cHJwNGhhbzF6Z2NJQzkzdUluazVpUTFUUmZ0RFE?oc=5",
+    "summary": "Apple hisseleri 2027 öncesi risklerle karşı karşıya Borsatek",
+    "feed": "google",
+    "tier": 3
+   },
    {
     "time_utc": "2026-12-29T23:55:44Z",
     "title": "AAPL Stock Price | Apple Inc. Stock Quote (U.S.: Nasdaq) - MarketWatch",
@@ -186,15 +195,6 @@
     "summary": "Apple’s AI Spending Strategy Helped it Win 2026. A Smarter Siri Could Help it Win 2027. Barron's",
     "feed": "google_top",
     "tier": 2
-   },
-   {
-    "time_utc": "2026-12-28T14:30:00Z",
-    "title": "Apple Rush Co. Inc. (APRU) Financials - The Wall Street Journal - WSJ",
-    "source": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44dU5GVmo2X0lQODl3WjBFWHZkeEdJSDVEZ2l2cWNIalZORG1lZWc1QVRVTGdRQ1JxZU5nVkZJN01sQ2pTdTdPVU1zdGxtejRiV2NqenliR3lieWhtNkVGN01tdWJDUEltbXI4ZWw3R2huQVlwQnJYZHpGUHBWMjg?oc=5",
-    "summary": "Apple Rush Co. Inc. (APRU) Financials - The Wall Street Journal WSJ",
-    "feed": "google_top",
-    "tier": 2
    }
   ],
   "ADBE": [
@@ -206,15 +206,6 @@
     "summary": "Adobe Inc. stock underperforms Tuesday when compared to competitors MarketWatch",
     "feed": "google_top",
     "tier": 2
-   },
-   {
-    "time_utc": "2026-12-29T16:07:10Z",
-    "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push? - Yahoo Finance",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1pDMFNQVEh6SUZzQXBIT25nS0VZN0JsQ3VTRGZCd0Z5RUNhbGJod1g1ckMySDhBX3VweUpPcDNhZ2xlN0RVb2Z5Y3hBT2otWW1EVHNzUWpuemhyb0VPbHlaX3hFLUVvXzNVNy1wNlcwSkllaVBEaHdONzBaVDJ1WHJUOF9UQ2RmUXNVZ2NkQjNGMnR6ZTE1c25JTQ?oc=5",
-    "summary": "Does Adobe (ADBE) Trade At A Discount After Its AI Push? Yahoo Finance",
-    "feed": "google",
-    "tier": 3
    },
    {
     "time_utc": "2026-12-29T15:11:13Z",
@@ -318,20 +309,20 @@
   ],
   "AMD": [
    {
+    "time_utc": "2026-12-30T04:00:00Z",
+    "title": "Why Is AMD Stock Down? Shares Fall 1.5% as Chip Stocks Slide (Dec 29) - Gotrade",
+    "source": "Gotrade",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84cVBOLVdVVFFNT2RHRm94MFR2bkhQcmlJZEFEQ0dfdUp5UUdVZHJBNV9Dc016NWp6dy0weG1xcnRJZmgzVFc4cVhjM3pGUnVscWdUT2FoRFBPeWFYRVM1OVVQS3d2X29iRW1NMXJ3TUtNT09JT1htdmkyMA?oc=5",
+    "summary": "Why Is AMD Stock Down? Shares Fall 1.5% as Chip Stocks Slide (Dec 29) Gotrade",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-30T03:13:02Z",
     "title": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained - Livemint",
     "source": "Livemint",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5",
     "summary": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained Livemint",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-30T02:35:31Z",
-    "title": "AMD Feb 2027 410.000 put (AMD270205P00410000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yNTkydExIVnlEUVhNcERsYi1zMjBMbnc2aGczX1Npa2dZaVFTM0xsLTB0M1JyNE9DVzFGYWRrZ1h1QlVrVVp5N0NpSXR0S2VJbFNQX2FVM0JaeFdRNktFQkxzUkI?oc=5",
-    "summary": "AMD Feb 2027 410.000 put (AMD270205P00410000) Stock Price, News, Quote & History Yahoo! Finance Canada",
     "feed": "google",
     "tier": 3
    },
@@ -363,11 +354,11 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T21:06:34Z",
-    "title": "AMD Feb 2027 485.000 put (AMD270205P00485000) stock price, news, quote and history - Yahoo Finance UK",
-    "source": "Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qZzFYajhnWFotbXV1c1BBYXVuRmdqWjBsTEtFZE5TRTVza1NZSDFoRG9DVThwTmREVWJaTkIwUklMRkdSOUVWUDRUUHFLcktsUGQxSkRQeW9iS3lUdkxaekE4cUY?oc=5",
-    "summary": "AMD Feb 2027 485.000 put (AMD270205P00485000) stock price, news, quote and history Yahoo Finance UK",
+    "time_utc": "2026-12-29T23:04:07Z",
+    "title": "AMD Dec 2026 462.500 put (AMD261230P00462500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Db296WXJFekhOSmJhRGtJeVh2MXJCOUpSRWItSkpXU1FhUWVrY0lWYlJpUVdwNkQwaGpaZXhyZTczdF94eWJSNWRBZTVmYy1UNDYyMFlxeXIxOVlOcWhyVnFGSkg?oc=5",
+    "summary": "AMD Dec 2026 462.500 put (AMD261230P00462500) Stock Price, News, Quote & History Yahoo! Finance Canada",
     "feed": "google",
     "tier": 3
    },
@@ -444,15 +435,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T16:43:48Z",
-    "title": "AMD Jan 2027 515.000 call (AMD270115C00515000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdFFCa2tVR00tMmlPdUplVDBEdnQ5cEllMzR6b2htU2dwQ25MeVZlY3dJajBFQXFJRERqcHRRNHhTd0xYLUhjcWlydHdhTTdkanRmbC10d0xvY1gwNVk4WU94MjQ?oc=5",
-    "summary": "AMD Jan 2027 515.000 call (AMD270115C00515000) Stock Price, News, Quote & History Yahoo! Finance Canada",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T16:42:35Z",
     "title": "AMD Jan 2027 280.000 call (AMD270129C00280000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
     "source": "Yahoo! Finance Canada",
@@ -494,6 +476,15 @@
     "source": "Yahoo! Finance Canada",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9weWw4aWpmU1NWQUh6QjRLWV9pTUJPdDFhOTRHWm1MZExOdEphVWtXeUt4ZmxoWlFLcmhKUE1KWUc2V0NaT2w1MTJtSXNNSDhRWG9lTjlJYnVSTTJnWVJHaFJCWHJfdDdIcVZwZg?oc=5",
     "summary": "AMD Jan 2027 370.000 call (AMD270104C00370000) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-29T16:20:15Z",
+    "title": "AMD Stock (AMD): 169 Days of Chips and Parts, $7 a Share - FourWeekMBA - Howl.Link",
+    "source": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QTFVLU09VaUNMMndQRlk1azRQUURYajFjb0F0ekdfMndaLWpiOHpBX1BTZzVjWWdCc3FR?oc=5",
+    "summary": "AMD Stock (AMD): 169 Days of Chips and Parts, $7 a Share - FourWeekMBA Howl.Link",
     "feed": "google",
     "tier": 3
    }
@@ -590,15 +581,6 @@
     "tier": 2
    },
    {
-    "time_utc": "2026-12-29T16:19:40Z",
-    "title": "Amazon shares rise on reported $7.5 billion Decart acquisition talks - scanx.trade",
-    "source": "scanx.trade",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXJRUExHSE9fYkFmNGFheV9SbV9pMzBVcUhkTXA1RXhpTDF4WV92YzVKa2lBcktIeXRRNVdPRlJjeFdRbnliWlQ4ajI0SWN1NXRoTlRad1hoMkxKRWI1U3ZYSWF6eVJiNmI3S0RPTnktNklTR1lRU2txTThTTFpFd0ZMbkRrd2JRbmNaSXppeC1VX2FOTmQzamZzdlZiV0NQNmFDd2NiOGlqYXNqUy1veExIWHRWZ0NGY1E5UW1R?oc=5",
-    "summary": "Amazon shares rise on reported $7.5 billion Decart acquisition talks scanx.trade",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T15:56:00Z",
     "title": "While Amazon Is Buying Nuclear Power, This Small Nuclear Stock Is Buying Uranium Assets. Is It Worth Investing In? - 24/7 Wall St.",
     "source": "24/7 Wall St.",
@@ -613,6 +595,24 @@
     "source": "Kotaku",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1l3TkdTUkV3bXJzN3FJU0dPLTloR0t4azh3dzBQRG9EOHVGY0x2WTc4anJTZy1OM3ZXbm9DWEhGbHgyQ2l1XzA5V3g2WWd5Nk9iWEJ6UDh2eUt0Q2UwSjR6WGpMbFFONnVsZDFMbTZYd3RSbVhRS0RHZFRHaE5Yd3MwZGNpREVKZW1tOGxzS1RrTUlZM3JIczlsSGNnaW52b3pXdHFqZWtuSWpURmtPMzhIaWh5ZVB1RHB6RGVlbmloU1FRRm5wS3lmN0k?oc=5",
     "summary": "Kingston NVMe SSD Gets One Last Price Cut Before 2027 as Amazon Clears Out Stock Across All Capacities Kotaku",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-29T15:03:00Z",
+    "title": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWZwSm05bUpGU3BQSnR3T3RBYXYxY0o5b2puWHNIYzdwYVhmSjBHOUktRkp4QzNjVE1DSUpKdXhySU5VZXE2cEV3cWdjaWpPZ19oZm5XQ2ZWV09zODJpMGM3MUFsdVJ1bm9ndnd1akFKQzl3NWhvdVdvZGNvQ2oxRGV0bkpjNDZLMEFJTkZKRnVCWWFKeHllUVFVNTN6ZE9QejFlNjA0WngtOWxFeXhkUUJRcG1nZG1nRVFaRFhR?oc=5",
+    "summary": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030? 24/7 Wall St.",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-29T14:58:27Z",
+    "title": "Amazon.com valuation metrics compared with MercadoLibre and eBay - scanx.trade",
+    "source": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRERJZHJLRUxVMDhEeEJBdmtlbWJidG9tLXppRHZ1M3gzdlJEVDc1NEhwWER6cC1VQzJQVXR5WHRnNmt2T1phSl8xM3A5UUYtMFBhRmx2U0p0S1hXRzZvR2Uyam81MlBBcUJDT2NteWhWQnp1OW9acFJ3RThxUHZfdkVVMWVhSkJxZy0xLVFaaXdoemFNdmp2bXpZTkF4U3F1WEZ3SFhQaGpaMG5felFlbmRn?oc=5",
+    "summary": "Amazon.com valuation metrics compared with MercadoLibre and eBay scanx.trade",
     "feed": "google",
     "tier": 3
    },
@@ -669,15 +669,6 @@
     "summary": "Amazon.com Inc. WSJ",
     "feed": "google_top",
     "tier": 2
-   },
-   {
-    "time_utc": "2026-12-28T05:01:44Z",
-    "title": "Amazon AI health assistant duped into helping list own bugs and errors - Financial Times",
-    "source": "Financial Times",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVFYwc3N6SUlLeEprblo3RW93QzVZNDlnaWV1aU4zaG9TVEdNSVlTbVh3MWQ2VnVJcWpTMmR1c1lhOVVtZVIyTkF1cG9CSVNrOEdDdXFjb3h6SHlmckVjY3BKTnh0WEVBLXNITXRkcWRYYV91SEZLV1JRM2pqYjN3ZWlEQVo?oc=5",
-    "summary": "Amazon AI health assistant duped into helping list own bugs and errors Financial Times",
-    "feed": "google_top",
-    "tier": 2
    }
   ],
   "ASML": [
@@ -700,15 +691,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T23:07:08Z",
-    "title": "ASML Jan 2027 2720.000 call (ASML270115C02720000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94V3o2dGt3ZEZiN2QyZGlZYW9iX2RZZHcxOFJwbVBETTNOX0RfU0s0UUM5ZmNrQjFWZWtfTXpzWlRHNExsdWw3dmZrRWYxa2d5dE9QTW8tcEpSVjFjbWs1Y3ZjZi1FQQ?oc=5",
-    "summary": "ASML Jan 2027 2720.000 call (ASML270115C02720000) Stock Price, News, Quote & History Yahoo! Finance Canada",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T21:45:04Z",
     "title": "Here's Why ASML (ASML) Fell More Than Broader Market - Yahoo Finance",
     "source": "Yahoo Finance",
@@ -723,6 +705,15 @@
     "source": "TIKR.com",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcnNSLW80UU5FRkJ5cVVlZXQ3Y1Z2MVJoVV8xNVhiRjBiQzBoQjhEVFcxWkNCWWN2bzFHNWpsZjJyV1pIQl9oWVN3eHN1bndRQm4zLUZFTlRRRWhpVmVVVWJZd0VqZlVxc1NiWW92U2JXM2t5Z3BaS1dXWUZ4TG94ZXlLSVk5MXZPdkJEcGJFOG44bjdEc0FTVjdfYlh2eFk?oc=5",
     "summary": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950? TIKR.com",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-29T16:36:32Z",
+    "title": "ASML Dec 2026 1297.500 call (ASML261231C01297500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56ZXBteVVlTWxremNHV1pBZFVQV1J5WTNnYTc1emExTm5OY2NkeWIzNzZXX2pVYk03cDE3SVExaDB0ZWlrQ2swR183cXozZm5Eb0xTZ25HcGNyaFhVbTJ0eld1TFp1Zw?oc=5",
+    "summary": "ASML Dec 2026 1297.500 call (ASML261231C01297500) Stock Price, News, Quote & History Yahoo! Finance Canada",
     "feed": "google",
     "tier": 3
    },
@@ -791,10 +782,10 @@
    },
    {
     "time_utc": "2026-12-29T09:49:36Z",
-    "title": "ASML Has More to Lose in China Than Chipmaking Equipment Sales - Yahoo Finance",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXJZcWptTXVCbGpMU0RRMTBiRXc1eERFcEV6eWpmZkZScEJkNnRzc3BodDdoNVNSTXlQUHJUSTJFekd4cTZvNE1YZGNreHNVV0ItMTJKemZQR0tkbENnQ2lodEJEeURGVmgtdWl2bUxQbEhXRTZEcUlSdllKNkFTOHZYaFc3UlltQ3Y0VGNSU0FoUmRFc1Rj?oc=5",
-    "summary": "ASML Has More to Lose in China Than Chipmaking Equipment Sales Yahoo Finance",
+    "title": "ASML Has More to Lose in China Than Chipmaking Equipment Sales - Barchart.com",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnVQMWtqSDFVYnp3UVlwNG5nNmZoeGFjbWVvWEFmU0hud2J2STJHVWFwSG5nMzRzVlZ3TDVHUmRtd0xXeTZpRm5JVGRmUmNhRXVVUVduZEcwWE1yQk9uV05OQnVJeUNnZG0tWFhwZ09Rc2ZzRXVZSlZIeHRucG5VM0toU0oxR0lHbEM3blNVbG9SN1dWLTJTa0I3ejZxbWR3b0RRXzlnd0dQUQ?oc=5",
+    "summary": "ASML Has More to Lose in China Than Chipmaking Equipment Sales Barchart.com",
     "feed": "google",
     "tier": 3
    },
@@ -835,11 +826,11 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T07:15:18Z",
-    "title": "ASML Jan 2027 1345.000 call (ASML270108C01345000) stock price, news, quote and history - Yahoo Finance UK",
+    "time_utc": "2026-12-29T07:34:03Z",
+    "title": "ASML Jul 2027 880.000 put (ASML270716P00880000) stock price, news, quote and history - Yahoo Finance UK",
     "source": "Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wTDhKVFRqRVh4VHBINlBEQjl4c1BTcV9ucHZuV0hJSnVlQm9YcUYxU0g2VE1WUHBpcUJES2FsdHZwWUdHbmhuYzlFX0JYUEJfWWxWajJDTWhCbko3a294OENfX3VWdw?oc=5",
-    "summary": "ASML Jan 2027 1345.000 call (ASML270108C01345000) stock price, news, quote and history Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KZ1hIMk4yWGFYOGFnUGhkYy0tYS1iWm1Ja1FXRnhnY0wxakQ4dTBDUXVLVWdlM0lfZ0tCd3ZoUmlwN1c0LWloSnhYdGNKWm5hZmNtOU1oMVp4cE5XbVJiV1NNQV9IQQ?oc=5",
+    "summary": "ASML Jul 2027 880.000 put (ASML270716P00880000) stock price, news, quote and history Yahoo Finance UK",
     "feed": "google",
     "tier": 3
    },
@@ -863,6 +854,15 @@
    }
   ],
   "AVGO": [
+   {
+    "time_utc": "2026-12-30T04:38:25Z",
+    "title": "Broadcom için Oracle kredisi iddiası gündeme geldi - Borsatek",
+    "source": "Borsatek",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hd1JxRGplWDlISGZaN0VuaG5qdFl6WFkxd1R1Y3NFcWZGdks0anM5S0xlSEphWUwyVGRzVGNoRGFiLUlVc0xRcWw5ekt5ZDdnZm9LdDBJM0VOaEs3ckdydGk4WnVQRlVnSFJDTg?oc=5",
+    "summary": "Broadcom için Oracle kredisi iddiası gündeme geldi Borsatek",
+    "feed": "google",
+    "tier": 3
+   },
    {
     "time_utc": "2026-12-30T03:24:00Z",
     "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - TradingView",
@@ -916,6 +916,15 @@
     "summary": "Broadcom Stock: Five times above $400, held only once AktienCheck.de",
     "feed": "google",
     "tier": 3
+   },
+   {
+    "time_utc": "2026-12-29T21:35:28Z",
+    "title": "Leverage Shares -3x Short Broadcom (AVGO) ETP Securities, SAVG:LSE:GBX risk - Financial Times",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYVVJsd2lxaktnRHNjTjByZWoxRHhOVVNrT0hBV2gtMGV6cHZiMURJTjYyVGQ5RFlEa25oVVpTdmhIc1BBQzU0SEQyZUszLVdYdUEwLUt4WGdmbmFtc2hkTEtlcEpVblhOdUswbjhTZw?oc=5",
+    "summary": "Leverage Shares -3x Short Broadcom (AVGO) ETP Securities, SAVG:LSE:GBX risk Financial Times",
+    "feed": "google_top",
+    "tier": 2
    },
    {
     "time_utc": "2026-12-29T21:28:28Z",
@@ -1017,24 +1026,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T15:53:15Z",
-    "title": "Broadcom's 2028 Earnings Power Is Still Being Underestimated (NASDAQ:AVGO) - Seeking Alpha",
-    "source": "Seeking Alpha",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQk9jUDNOcExYNHBVR2hvd3N5Y3kxOEhsdm0yMFFfOGNpNDJiTjVFbzItR2lhcUZ0cHpCTWhiSndyX3pmYnRULVFkSF9JRVFIWVVxUUJLcnFUQlNnR01yZUcxUjkzWG5rXzdJSlNYV0RZTUxnMHRLMHBqUmtBMG1rV05JYlcwTXJoVG55YUZEbkphaGlxTlZ5OTJObFVMSWhu?oc=5",
-    "summary": "Broadcom's 2028 Earnings Power Is Still Being Underestimated (NASDAQ:AVGO) Seeking Alpha",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T15:53:15Z",
-    "title": "Broadcom's 2028 Earnings Power Is Still Being Underestimated",
-    "source": "Seeking Alpha",
-    "url": "https://seekingalpha.com/article/4980866-broadcom-2028-earnings-power-is-still-being-underestimated?source=feed_symbol_AVGO",
-    "summary": "",
-    "feed": "seekingalpha",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T05:21:21Z",
     "title": "Broadcom Inc (1YD.F) | Stock Price & Latest News - Reuters",
     "source": "Reuters",
@@ -1064,29 +1055,11 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-30T01:33:02Z",
-    "title": "Caterpillar (CAT) Down 0.4% but Still Overvalued - GuruFocus",
-    "source": "GuruFocus",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMlowV1lZVWpRWWttWjZZMkI3VWI0NGJOZFhLVmxtSmdNTXB5ZHktOTgzN0RyMzFuMEhBVUh3LVVkREJzWjlqc0lnNFlQOVl5bXNHTkQzaDRJVTI0OGxSeHJMN1FybVRTSlFRLWxGSnlkclFGZjNNRG0zYkpwQVcwcGJwMWRRWm9rRWhV?oc=5",
-    "summary": "Caterpillar (CAT) Down 0.4% but Still Overvalued GuruFocus",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T22:44:54Z",
     "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050? - TIKR.com",
     "source": "TIKR.com",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajJ3VEpZYnhOYmJLdVotUGpXNmV5TTRmTlJrWnRoWGVlQXRhRWFOanR5Wm5NckhEcUJVM0pHSjJqU3o1YnJZRDNZUHFKT2pnT3kyLWUtR1BGd1RUelo4dzlfd1VCai14QmV3bmx2aWRJcjA5c2o4MEJuQ093R2JfaklPY3cyMVhFaGhHbkxNRHloNHBTVlNVd0s0TVI3Z1B1SlFTQTJlcFY?oc=5",
     "summary": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050? TIKR.com",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T19:10:15Z",
-    "title": "Kaplan Fox Continues to Alert Investors of a Securities Class Action Deadline on February 19, 2027 Against Caterpillar Inc. (NYSE: CAT) - NewMediaWire",
-    "source": "NewMediaWire",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNG1vX3VIRDl3UTJRNXRvU3RwOXJObUhQUGZKZjc0TFBVczFmT3ZwdEJwQWlFaGthT3ZHeFhmaDJhbGh4b1Bkd3ZwUFE2VGVtZHlHUkNSVmdQODRteWNsdzdtTWMtdXliOWN6a2J3amYwUC1rU3htZnZnRDJoRTFPYkRsdHp2UXJHWWVoOXhVbjM1OGJlQUEyR3pET2YzNmc4YVBGYzJIQ2JXR1JiaWhGZXYxcHc5d3VfZ1RIdFNpckctYl9hT1RCOWRqODA5THZDLXZJMEFmRTlOancydHR0MlpteWdST090Mm5oa2g3ZHpoRW5ZOVYtRWxpdWdTRkx3WUE?oc=5",
-    "summary": "Kaplan Fox Continues to Alert Investors of a Securities Class Action Deadline on February 19, 2027 Against Caterpillar Inc. (NYSE: CAT) NewMediaWire",
     "feed": "google",
     "tier": 3
    },
@@ -1181,6 +1154,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-28T22:53:47Z",
+    "title": "Kaplan Fox Continues to Alert Investors of Caterpillar Inc. (NYSE: CAT) to a Class Action Deadline on February 19, 2027 - NewMediaWire",
+    "source": "NewMediaWire",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2FQaFJkUXA0amM1MEJDMFdZOUZyT3ZCdEhJWlFOdGQ1SVB3eFlua19BdlFJM2J1aUcybExyWkt2MzREU3Vtbl9YajlpRmlCMWR0NVBtYmFoTjJxQk9GMzQtaDB0OXJvWDVCOVVyQXpxMU1vQk5VajFEZkZiWFUxeThmbUtzdG1sS3ZKZ0Nxa05CWGZJeTVDY0lLR2FBRFYxbmxvWGFtZm44bTFCVmRlcEM2OUNSbnUyQ05aZkdZZ2lrQkFvTDhxdkw5RHh0cTZqR2ptRS1SMTZwX1VHdTVBOWJJUWgtV2NCZEpHQw?oc=5",
+    "summary": "Kaplan Fox Continues to Alert Investors of Caterpillar Inc. (NYSE: CAT) to a Class Action Deadline on February 19, 2027 NewMediaWire",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-28T21:47:00Z",
     "title": "Jefferies' Stephen Volkmann on the road ahead for Caterpillar - CNBC",
     "source": "CNBC",
@@ -1204,6 +1186,15 @@
     "source": "kalkine.com",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWZ6ckJ1dy04UjhKZnd3QmNMcG5INi1WTzFGckVIQTdOVHgtMmQ3cVdwQ2ZRb0hNT0dBSTNQczgxVWM4VTNWdlVjOC00VkRCVTh4VklSaHBFMkFmbU1FSFBxTExCVk9mQlJVcDlveW5iam1ScXN2bnRoQktTUEJMdWNpdy1qUVRtUEF5X184ZDhzaW9ubWdsS1RfMHVrZnVjUy15SUw3YkgtMEl2T2R3QnZn?oc=5",
     "summary": "Jason Kaiser Acquires 15 Phantom Stock Units in Caterpillar Deferred Plan kalkine.com",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-28T18:27:18Z",
+    "title": "Caterpillar CEO Creed Acquires 27 Phantom Stock Units - kalkine.com",
+    "source": "kalkine.com",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3FsV2tZM3pOWnA4SExUN0o4UDhWTC1XTEFrMWRiQk8tTGxvdmNIb0RlWnkyYUh4Mkl2UjczRGphWEpJczlYUHo4QlM4YzVaa212Sm1VUWpYczRZV25QYVcwaHctZnF2QklFMFNkMUo4SFpvd3JtWU9vaFU0VVlUYnE5cmJMY1RfdjdvWDViLWxxeWJGX1I4?oc=5",
+    "summary": "Caterpillar CEO Creed Acquires 27 Phantom Stock Units kalkine.com",
     "feed": "google",
     "tier": 3
    },
@@ -1302,15 +1293,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T15:44:38Z",
-    "title": "COST Stock Price | Costco Wholesale Corp. Stock Quote (U.S.: Nasdaq) - MarketWatch",
-    "source": "MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12cWdIdnFzeGpIelpkWUY3QnBHYm1lSWg4djF0eWdjYzduZXVXc1lFdm1RLUotSjBPLXIyekhzQldhLW84ODFJQTFKbkhGUWFDQzZmdHd0MkhKcmpO?oc=5",
-    "summary": "COST Stock Price | Costco Wholesale Corp. Stock Quote (U.S.: Nasdaq) MarketWatch",
-    "feed": "google_top",
-    "tier": 2
-   },
-   {
     "time_utc": "2026-12-29T15:42:39Z",
     "title": "Costco shoppers could lose out if they miss Dec. 31 deadline - Yahoo Finance",
     "source": "Yahoo Finance",
@@ -1365,11 +1347,11 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T00:17:42Z",
-    "title": "Form 4 Costco Wholesale Corp For: 28 December By Investing.com - Investing.com India",
-    "source": "Investing.com India",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEVzT21fSEZHSk9ZaGd3RlJFWVRhVzFwOEdEV3UwRV82OTlXa3Y5akhBYjlqeEhiRzU0RTFnaGVXWk5rUjA5NjVLZ1RJc2d0Z3dZem9ZWFVJSHY2b09wQUtaWGNMQkp2RWF2WUl5Rk5OdWhwUFJJSXlMb0NJZDhuQlYzM0N1Ry1DeDRrd01jb0xONWVKSHJVNUhmaUFycnZVRnJZOFoyMFg?oc=5",
-    "summary": "Form 4 Costco Wholesale Corp For: 28 December By Investing.com Investing.com India",
+    "time_utc": "2026-12-29T00:53:12Z",
+    "title": "Form 4 Costco Wholesale Corp For: 28 December By Investing.com - Investing.com Canada",
+    "source": "Investing.com Canada",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdTVkOU1wQVFKVnlQai1JYWNXUlI0X0xFVFpsUGg2d2d4dHdPV0tna0hkT09CQmxoSE1na1NBZWQwYTU1TTkxLWxPX0NZWG9LTUpiVUlEbkxNdXlONXJKSEp1aE1zdE9jSWNILWZrTTRNd1NISEUwa1JOcnd6Y2RMR0R1RlQyS2ZnOE1sR3J5ZkpSdzlaRmJJeGt1SFBqQjMyeHJjeE1OZHo?oc=5",
+    "summary": "Form 4 Costco Wholesale Corp For: 28 December By Investing.com Investing.com Canada",
     "feed": "google",
     "tier": 3
    },
@@ -1442,6 +1424,15 @@
     "source": "Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeTZzNmtVUXlnOVFLNllLWTV1WVE5Q0o3MmVURXJiMS1CNE1IUktsNmFJdXVCdFJuaEpPQWliSklJUEFiQS1qaVYzTDFxUW1EZmdhOW5Ud3NXcnlobjZaWENrMk42SVlhNi16eVNvNXRXQWVpMHM5Y1pFV19QYjBZN3lGeGhqOERXSWZNQTFad0dHLU9NUGthT1VHWQ?oc=5",
     "summary": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase? Yahoo Finance",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-28T13:00:00Z",
+    "title": "Costco Stock (COST) Gains 0.5%; $490M Refunds Fund Cuts - JournalArta",
+    "source": "JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNURMUFI1U0ViOHpLWmxFX1ZPRTNWSUFuOExuZWNJRVNJaGJnR3U1RUN2OFlJWDlsR1gxb0NqWHZ1R1J0ZGVuU0FyaklJU2VyQVJkemJiZnByUm5LTTdycmNoS1pDQ0R2eWw5NzliN1lFTlNYWkJYdkxQTXBHLXJSRkljN2o0amFCZkx4ZkN2VU0wVmo2RVRMaVZhSnBlTzdQQkQ1bm5qVUE?oc=5",
+    "summary": "Costco Stock (COST) Gains 0.5%; $490M Refunds Fund Cuts JournalArta",
     "feed": "google",
     "tier": 3
    }
@@ -1821,10 +1812,10 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-30T01:00:36Z",
+    "time_utc": "2026-12-30T01:01:01Z",
     "title": "GE Aerospace (GE) Falls 1.3%, GF Score 79/100 - GuruFocus",
     "source": "GuruFocus",
-    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNNV8wWmZYN3AzQ0VCcGNGeTRmMnItX2pTa0lsRWZCN0VlZ25tcXI5LUlRdEd0N2cxa0JOemxuVTlqUDl5cGNYQWRPZjBQWUtJTlBRTVVpdHZTQkFuZ2ZwUTJTV2hRWUhLNUttQXBwbGlqRVRCNV91OFdaYV9CS3BGSkdTYVJCSm9Fcmw5ZzlkZTN5S0kxanRrWGdubnR0VkJQNTRnS1hGNFpPRDlNd0gtTTlkMmlMMmo2YzJfcnFxN0sxYWVDY2x0bkRfVjN0Qzl6ZXQ1aURyWHl4azZDZkd5Vk5mTWs2OUIwVEoxWmNZYlZsQWJUaThFT3BPWmRIQml1dFBMZENYbnM4TUhyTUlnNTNpeGlPQmpsLTJ1YmozREZPb0dGV09ETE9RTVFwZkpPSlRLOUZzTQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTnNFaVdVc2RST0Zvak53SV9QRUJyaUlfbzdPYzM3WVZxYmhxMTNMTFAxMmJzYW4zNFhVUGZWTXFWcVZ5dXREclVScTFkY3ZmOUdObDVETWlOM3dheXFCRTBjYWhhQlVxZ0RvaEZ3VkpMLWNpOS1oazhiOW90NlVGRGtNLUc?oc=5",
     "summary": "GE Aerospace (GE) Falls 1.3%, GF Score 79/100 GuruFocus",
     "feed": "google",
     "tier": 3
@@ -2003,15 +1994,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T23:24:08Z",
-    "title": "Alphabet, Nvidia and Micron Fall as US Stocks Close Lower for a Second Day - StockTitan",
-    "source": "StockTitan",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5",
-    "summary": "Alphabet, Nvidia and Micron Fall as US Stocks Close Lower for a Second Day StockTitan",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T22:58:20Z",
     "title": "Alphabet (GOOGL): 100 Shares Carry 14 Anthropic Shares - FourWeekMBA",
     "source": "FourWeekMBA",
@@ -2102,6 +2084,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-29T09:59:39Z",
+    "title": "Alphabet Inc. (GOOGL) Stock Price Prediction 2026 & Forecast - CryptoRank",
+    "source": "CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KaG1UVU5sYzNvdWhpUnlCU2hmc2NWVkpSbVZob0lWalN6WnNsRnpGRVlyT195dUZ1M29XaFRqZFpQb2k1R0RyQjhVbHAxUHBQMkZWSTIxeEE1Sk1JWlBybXcxcw?oc=5",
+    "summary": "Alphabet Inc. (GOOGL) Stock Price Prediction 2026 & Forecast CryptoRank",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-29T08:11:00Z",
     "title": "Alphabet (GOOGL) Stock Price Prediction: $290.85 tests resistance as Citi and Ives lift targets to $375-$400 - Blockchain News",
     "source": "Blockchain News",
@@ -2144,15 +2135,6 @@
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWR5ZXFVckV4aTE5aTR5b1l0aXJ1SnlZLTlnU1p0eFdoVjE4NnFWNnFobEY1TXdFd2hQMVREeHNkR0FVeXV1U0p5WVREeENhRk9kU19NWFhpOWtNd29BdnM4ODV0U0h6MkhKRG9XbGhUS182eDBvcE53U1l6c2VLd0NYcVBnR3ppWUJIWVFRUGgxQ2tRRWZnWXVtaVNranRXRmxuajdDWUFXZmJXUE50SjlrZjl3aXozZC1VX0t5WV9DWi00U2c1Sk5kYjdUZThRYzVNMDl1YVUtVEt2LVg4?oc=5",
     "summary": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta TIKR.com",
     "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-28T05:39:44Z",
-    "title": "Google bars Gemini from helping crack encryption",
-    "source": "Seeking Alpha",
-    "url": "https://seekingalpha.com/symbol/GOOGL/news?source=feed_symbol_GOOGL",
-    "summary": "",
-    "feed": "seekingalpha",
     "tier": 3
    }
   ],
@@ -2208,15 +2190,6 @@
     "source": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc25EbXNROEVEdkFYYUtWVGdDZG1FRzlleXhBVFFUZy1aUUY1eVB2M1pDNkI3R0FCX2RaejhGXzV0QXlDVm5CZFBQSGxRTlJ3S0NZSGpwTkF5elNrNjdhY2txbWdBLXpEOEt0SFQzdVhyckwwZVBERFVqOGJEc1NFLWhBc1ktTG93bTdsdXVJQXU1b0lOYU00Sjg0ZHFGaTFpLXdvTlhtRnNpOXhKVWNWRFI0SXhYZjg?oc=5",
     "summary": "Home Depot's Repair & Maintenance Sales Rise: Is It Sustainable? TradingView",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T08:42:09Z",
-    "title": "People pay Home Depot to do contracts under their na - NewsBreak: Local News & Alerts",
-    "source": "NewsBreak: Local News & Alerts",
-    "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPN1BYRnJxM3B6dkQ2RXNKX3NkV3dJM1lJMW9aNmtuOE1oc0J6Y2JTN3RHOGRUU285MFZjZnRSUllKOXliU2RLZzVlOXFONjlMTFhEZVV5RHZFMERaVldBYjBSbkFfSExaV3lLN2xWdWNpX0RWeVZqTFQzRWxkdEFSZl9kdzJ6UllYajRxbVpiN2pZM3lKM1d5YWhoWnBUN0RuUGFwVU55VHdDclg2V2VncUlCUGxmZGYwRXNBZlp0YTVtQnNYZFpPYjZMZWZCdExFQ0dEckFVTmJmd3lMdmVaTzh0U0RHVTE1NGdpWm51UVhoazM4OGVDMXFhWVJjTUlZZnl1c1d0NTd1ZmlIN2NpbXN1OFNBdE1nRVNOTl95N01JUGtndjRHQnpiR0NJQ3VCbUVNSVdLSnRNOVJXOGU3eXJxRUZ0cm5vUUVjM2lNNl9vY0VfVVQyOVhqVXlLMzVTVVdsLXdBOUQzbnE0QUdPSU9rVjhzRmpEeXJyRll1bWtDRi1GNWtoclJEQ1JsQ1VKX2ZGQTJzSk8zeW1Hb1NmTTRMalk3c0ZDSWczZXU4OU1tYUN4LWs1Q2J6S2JhNWs?oc=5",
-    "summary": "People pay Home Depot to do contracts under their na NewsBreak: Local News & Alerts",
     "feed": "google",
     "tier": 3
    },
@@ -2294,6 +2267,15 @@
    }
   ],
   "INTC": [
+   {
+    "time_utc": "2026-12-29T23:25:00Z",
+    "title": "Chip Stocks Slide as Intel, Teradyne, Camtek and Amkor Lag a Soft Market - BigGo Finance",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYXFSdl9KbU5GN3VacV9pQzBtd3Z0YmI1ZXd6dGNnbEYyb20wUGoyMDc2Unc4OXJaZTAwbTdtcjEzT2J3NnA5ZEprOWRadFdQOGFjUldDZVB0T0xkaHdPTk1vSEhKUHQzR0dmbU1lTlltbi1meGc?oc=5",
+    "summary": "Chip Stocks Slide as Intel, Teradyne, Camtek and Amkor Lag a Soft Market BigGo Finance",
+    "feed": "google",
+    "tier": 3
+   },
    {
     "time_utc": "2026-12-29T22:23:42Z",
     "title": "Intel (NASDAQ:INTC) Stock Price Down 1.6% - Time to Sell? - MarketBeat",
@@ -2421,15 +2403,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T12:13:05Z",
-    "title": "What's Going On With Intel Stock Tuesday? - Benzinga",
-    "source": "Benzinga",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXh2SDdfSFVESEZmdVROTnphU3UxdEROSTh3Vnk1M0xQZmJGTWRjZWJhR1N6NzFQNTFIMUplMnN6bGd3UVhaWEJ5YVBHbW05VThLaTVQZExvNW1Ic0ViU2k2SlV3YVhudmRIQ2I1cWNzNjJjWGk5QXM3X3lpRHR5RVBjOWg0aGtkY3kzTlVaSzlyWDM3aHNYTm5LdDdqaDVadGt0SnVB?oc=5",
-    "summary": "What's Going On With Intel Stock Tuesday? Benzinga",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-29T11:45:00Z",
     "title": "Intel Corporation (NASDAQ: INTC) Investors: Bronstein, - GlobeNewswire",
     "source": "GlobeNewswire",
@@ -2504,6 +2477,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-28T14:30:00Z",
+    "title": "ISRG 261231 355.00P (ISRG261231P355000) Stock Options Chain | Quotes & News - Moomoo",
+    "source": "Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41bVlQUzQxaElXZ0NVRFEyV0U4OFJDbThQNF9oWlpRZ2o1TG5Nelp2bEwwU0R0cXFSX2pZc1ZCUjZoM2doT3RNYUFKR3VHWE9HUXlub3o0aFljTmxiQzFsUg?oc=5",
+    "summary": "ISRG 261231 355.00P (ISRG261231P355000) Stock Options Chain | Quotes & News Moomoo",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-28T13:12:00Z",
     "title": "ISRG Faces ASC Competition: Can Its Ecosystem Protect Market Leadership? - TradingView",
     "source": "TradingView",
@@ -2514,6 +2496,24 @@
    }
   ],
   "JPM": [
+   {
+    "time_utc": "2026-12-30T04:58:38Z",
+    "title": "JPMorgan Chase hissesinde korunma talebi arttı - Borsatek",
+    "source": "Borsatek",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EbTRsNW54Qk1YcTlFVWRpT29hNFVXcjlidUFLRHk4WDViWVdpQVBrcnp0UHBvSXV2bExYOGZiS0RGWTFQYlRNNTYxSVVhYzNPcndwRzVmYXJfOUU1QXBJb3d1cXAxTmxaWnc?oc=5",
+    "summary": "JPMorgan Chase hissesinde korunma talebi arttı Borsatek",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-30T04:28:38Z",
+    "title": "Goldman and JPMorgan Got China Stocks Wrong. Can 2027 Prove Them Right? - BeInCrypto",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSFlRalFMcWhONWhHV2IwamNlamE5NTB6djZOS1ZIXzRBdVQ1b3RfRk16cDN3X2RqSHVoYV9idTRJS29QMy1JTHpnMHd2aUZMdnp3Q213S192SWJ1UHlJR2hhX2ZzcUtxZi11Y0NBbjRZUQ?oc=5",
+    "summary": "Goldman and JPMorgan Got China Stocks Wrong. Can 2027 Prove Them Right? BeInCrypto",
+    "feed": "google",
+    "tier": 3
+   },
    {
     "time_utc": "2026-12-30T04:22:59Z",
     "title": "Dixon Technologies Shares Crash 14%: Why did HKC JV deal fall through? JPMorgan sees 57% upside - Zee Business",
@@ -2540,6 +2540,15 @@
     "summary": "JPMorgan Chase & Co. and Affiliates Report 5.03% Bannerman Energy Holding The Globe and Mail",
     "feed": "google",
     "tier": 3
+   },
+   {
+    "time_utc": "2026-12-29T22:25:48Z",
+    "title": "JPMorgan Chase & Co (JPM_pc) | Stock Price & Latest News - Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUDVFSHo4NVF3NkEweHMtdG1yMGVZX0tWNUZPTHVILWMxRVZ3WlByNTNEUFdnUWtHLTFCZWNJb0dvTTlRQUdtSnVraFh6OGJLTjBLSmg5b1VtamdZOUpjSjB5ZUQ0dEdKNW5v?oc=5",
+    "summary": "JPMorgan Chase & Co (JPM_pc) | Stock Price & Latest News Reuters",
+    "feed": "google_top",
+    "tier": 2
    },
    {
     "time_utc": "2026-12-29T19:20:23Z",
@@ -2569,6 +2578,15 @@
     "tier": 1
    },
    {
+    "time_utc": "2026-12-29T16:50:48Z",
+    "title": "JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF BBAX (Argentina: Buenos Aires) - WSJ",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQU9JSklWa3UyLU1RSHZ2ZkNjbjhhSy1VZXJSOWZxMVp6dVdJY3BNRVhhV3U4RnR4SG42cVF0RnVKUUVkbXhwV2s3RTdtWWp2U01ZNnBuOG50ZlhLeDJwUklHUXR2dTZKemxtZzhVeEJfV2RFV3BFWVBGWEFOdXhhODJxVGtmN1VBWThv?oc=5",
+    "summary": "JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF BBAX (Argentina: Buenos Aires) WSJ",
+    "feed": "google_top",
+    "tier": 2
+   },
+   {
     "time_utc": "2026-12-29T15:57:00Z",
     "title": "Michael Burry Just Shorted Palantir at $208. JPMorgan Sees $262. I’m Still Buying - 24/7 Wall St.",
     "source": "24/7 Wall St.",
@@ -2594,42 +2612,6 @@
     "summary": "JPMorgan Chase shares hold above support but neutral technicals dominate the setup: weekly analysis Traders Union",
     "feed": "google",
     "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T13:46:58Z",
-    "title": "JPMorgan BetaBuilders Japan ETF (BBJP) ETF Price and Holdings - Business Insider",
-    "source": "Business Insider",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbjZyaDRJODROdHNLTkdMcGZQNnFUbTFIdWQ0dGVBeUpsNTVRLXBmQVFlRGNIMi00ZFpLQjlIeUZpUnBlT1B6b1AtUEVjbEFUcnIyLUktb3ZmLVdXd19USnNjaW5PS3hxNlo0cktqNkwzeGVpbjFhYzdRajNhUWltaFJXbEVVMlV2NGdHV09uVDJQa00?oc=5",
-    "summary": "JPMorgan BetaBuilders Japan ETF (BBJP) ETF Price and Holdings Business Insider",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T12:32:46Z",
-    "title": "KR5237A29069.KS Purchase info | investment information for JPMorgan China Pioneer A Share Eq-FoF C4 stock - Yahoo Finance UK",
-    "source": "Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQkIzRC1aTnZFT2dhQVNGSUJTQzU3aEI1eW41NkN5V3g1NXpsc05RUHgxYUx5N2J3aThJSkdnN0pITTk2Wl8xY0tOZEhldGtNaGRCZjhEa0FRR1VNcHk3NTFCSDVZQWVKeWxYNzd0cE9VSUk?oc=5",
-    "summary": "KR5237A29069.KS Purchase info | investment information for JPMorgan China Pioneer A Share Eq-FoF C4 stock Yahoo Finance UK",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T12:22:37Z",
-    "title": "JPMorgan Chase stock: Bank helped facilitate $747 million Syria payment - AD HOC NEWS",
-    "source": "AD HOC NEWS",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcTJRQ0xjMFpEajJycFlGbHV2d2c1TW12THpBSEIxdDNvdDM2cG9OVS1jNFNUdGhtRWdjV1dOT21hV2FZSl8xU2FRNlEwOUxPbW9sbEd5WHRMSTYwd2xGSXJwUkFzVFJVNHoyNVlONmw4X1oxbWhhQVZBTndVR2d2a1c2RmVReHZYaXZSZGV2dzRwbUVkeUJwbU5FQkhIdEs3X3pDMFdxMkgyZmhzd2k4YTRMclBXYWhOakhuUEE2dV9fdXU3aVp5ak1XZmQ?oc=5",
-    "summary": "JPMorgan Chase stock: Bank helped facilitate $747 million Syria payment AD HOC NEWS",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T10:04:34Z",
-    "title": "Jpmorgan US Momentum Factor ETF (JMOM.P) | Stock Price & Latest News - Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wb3BNMlZ4QTc5NWtrV0pFODg1Qnp4ZGtOV2hwaHU2WkdvdUxlbGVtMVNaSy14NTZ1c19CWHlmZXdJYzJ0TVg4d2FIYXVvM1ZKeUYyUk9WZE9nWGNNdHM3RVRGbkY4OWl6ZmhR?oc=5",
-    "summary": "Jpmorgan US Momentum Factor ETF (JMOM.P) | Stock Price & Latest News Reuters",
-    "feed": "google_top",
-    "tier": 2
    },
    {
     "time_utc": "2026-12-29T09:50:29Z",
@@ -3149,15 +3131,6 @@
     "summary": "Mastercard Inc. A: Buy by UBS Group AG (Nov 2, 2026) www.sharewise.com",
     "feed": "google",
     "tier": 3
-   },
-   {
-    "time_utc": "2026-12-28T15:35:00Z",
-    "title": "Mastercard Inc. Advanced Charts | MA.USD - Barron's",
-    "source": "Barron's",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObl9JUm50dUExRVgyUWl5aXhBZGt5SG42MGdzaDc1RmtEdjFNR2ZfLXN1Ym0tWFg2SGNRUWhYX2JjbEZnak5uOHFlN2cwVHJIcTRzZmZwaGhMdUxnX3VxTnZvQ0RVeHJxRFpELThZSV9hWnNZZlQ0RjhDRWNDX0RNMHhuWHBEY2hLZUE?oc=5",
-    "summary": "Mastercard Inc. Advanced Charts | MA.USD Barron's",
-    "feed": "google_top",
-    "tier": 2
    },
    {
     "time_utc": "2026-12-28T15:10:57Z",
@@ -3762,6 +3735,24 @@
   ],
   "NVDA": [
    {
+    "time_utc": "2026-12-30T05:00:02Z",
+    "title": "5 Stocks I Like More Than Nvidia for 2027 - The Motley Fool",
+    "source": "The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUTFxN1hzNTNzMU1rSE1DMlBoMUM5aDhacEJGd3FHQ2V6UmMxcTNqRXlFOFdkQzhBaUY0NlRaaXFZNGtNTWZ6ekJDTEc1VkFUcDlzdVVRdURPMXk0SDJLbE9Sa3V1MlBlaXZsVUlpN2VpTVpFME8xUkVCUVpQbGM4c1ZVVUE3ZVI1eWVOaA?oc=5",
+    "summary": "5 Stocks I Like More Than Nvidia for 2027 The Motley Fool",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-30T04:00:00Z",
+    "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29) - Gotrade",
+    "source": "Gotrade",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmx1NVJCUndOWFowSmt2eV9EaWwtbk12U1RWeXF2bDRCWnpZMnV5bW40ZVBaQWZQLUtreVFUeTBEb1N4VWFDOXg3ZzRGMXZreXM4Z2UxMll5NFBhZlFJTWNCQzVsMEE3cWx0UWRlaWJrLXBvdEF1TUlKSGxTYVQyUQ?oc=5",
+    "summary": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29) Gotrade",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-30T03:24:00Z",
     "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - Yahoo Finance",
     "source": "Yahoo Finance",
@@ -3813,15 +3804,6 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObU9Kb000NTZYRk5US2FPYkhsaG5ocWdzal9sNVRkdVNnamkxQm82dUpCRlVTWk9Pekh1ZkpDZXdtczR5NWJtbkZlR0xYT1MyT1lxTDJta0ZLUWF5QWFVSUVRLWtOX3hSMjdlbE5PN2xuTkVjdEhnUi1FMzlRdWtDQWRCeE8tUUlHWEdXVHN2NzlFT2k3RzF3eFNNN3pfM25BTkd4dGpoNlFOdDlGZUpKMWxhNFJQbUFkSFNURWxTLUZDWUZMWlVrMk1DbEpjbnU1UlRESW42bjBvd3NyQ2wwbE80eGtGVE85VThoVV9qejB3Zw?oc=5",
     "summary": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario The Motley Fool",
     "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T23:27:50Z",
-    "title": "NVIDIA BioNeMo - GitHub",
-    "source": "GitHub",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcGN6aHEyMDNXYnlnYVNvNmNhNXFvSVo0a19DdGJYU1dhdmZfaV9KWXB5eUtRMDV3R2ExdThVcjRtbXczd3lUR0pwR2h4RTdQczhaRGJ5VnNsbGhNTWFEa0hEVlJWNGlrM0JxVGt2Zk01V1U5TzZDLVlKZ0N6eHc4a0U4ZThFYlNJZHlocExmX0txX0Fsd2NzanlMeTlmbGtwRUpqMHExanlNQXdEbFJRRjZ5RHo1WHNkX0dkNGZJNHhLSm5oVHlzWExR?oc=5",
-    "summary": "NVIDIA BioNeMo GitHub",
-    "feed": "press",
     "tier": 3
    },
    {
@@ -3931,18 +3913,27 @@
     "summary": "Singapore charges Megaspeed over Nvidia chip transfers Financial Times",
     "feed": "google_top",
     "tier": 2
-   },
-   {
-    "time_utc": "2026-12-28T05:45:00Z",
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - AP News",
-    "source": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5",
-    "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips AP News",
-    "feed": "google_top",
-    "tier": 2
    }
   ],
   "ORCL": [
+   {
+    "time_utc": "2026-12-30T05:29:19Z",
+    "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001 - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWtBdWhsdDltaUdObFVUeGFPaFpDYVR0a2NGaE5RN05naUpXa1B4Rkd3YzBqZGxNbWlsd1JZckJjWVdNVFJDbk0xdnQzRDg5SVFmY3pneDVXeXRyN0FELWZFUEFCeWFqRmhIZzBhNmFWYlZBYm5CUEJROTdoUEZMaFlmeUZTM1dhb2MzWTAtODdJRTZ3WjRKQVNaMDY?oc=5",
+    "summary": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001 Yahoo Finance",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-30T04:38:25Z",
+    "title": "Broadcom için Oracle kredisi iddiası gündeme geldi - Borsatek",
+    "source": "Borsatek",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hd1JxRGplWDlISGZaN0VuaG5qdFl6WFkxd1R1Y3NFcWZGdks0anM5S0xlSEphWUwyVGRzVGNoRGFiLUlVc0xRcWw5ekt5ZDdnZm9LdDBJM0VOaEs3ckdydGk4WnVQRlVnSFJDTg?oc=5",
+    "summary": "Broadcom için Oracle kredisi iddiası gündeme geldi Borsatek",
+    "feed": "google",
+    "tier": 3
+   },
    {
     "time_utc": "2026-12-30T04:20:44Z",
     "title": "IT sector stocks today, December 30: Oracle Financial gains 2.14%, KPIT Technologies jumps 1.91%, LTM rises 1.80% - Business Upturn",
@@ -3981,10 +3972,10 @@
    },
    {
     "time_utc": "2026-12-30T03:08:00Z",
-    "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance UK",
-    "source": "Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZk1WeFpZOE9IRXd5dDRyVUkwQ1dXaUNUS3o4UlZlRkNBak9PTVotUi1vODhXQk5mSjh4eU8xeGlISGFMZ21zUW00TFdCMEpqZUhXQjZUanp6bDZ6MHNDNHBpZ3ZXc0JwSWpDMHpLSEtvcHZDMXZac0hLWGN2RUdwRHBOeE5NM3Fv?oc=5",
-    "summary": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia Yahoo Finance UK",
+    "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkRuVTNEWU1VMGQxblBCcE5LblQ4eU9mVk02M0pPWkdLTDYzMGFYbGdkZEFKdy1RaE5YVFFsOWRmTGxfNTFaZGtHcnIwa0JrN3d6c1Q4OUNvRzJLVlpLTEt5elNaM18xOHZoOVdrM2pPLVVQRGNlalctdEN3ek1RenI4QTZ6OUVzTXBETEpaQlJtelNaUG1jTDMteUU?oc=5",
+    "summary": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia Yahoo Finance",
     "feed": "google",
     "tier": 3
    },
@@ -4034,6 +4025,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-29T19:43:19Z",
+    "title": "ORCL Stock Price | Oracle Corp. Stock Quote (U.S.: NYSE) - MarketWatch",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fWXE2ODc5SzZOUmNtY2VhMDVRMEZzdF8xNEJ5QUMzRHZSazNWTk5oSzlkbUJKRUU1QkN0b0ZEM3dBRUdMcUVDbmJUM3VlRWMxalRLSWJ2b19TeUgz?oc=5",
+    "summary": "ORCL Stock Price | Oracle Corp. Stock Quote (U.S.: NYSE) MarketWatch",
+    "feed": "google_top",
+    "tier": 2
+   },
+   {
     "time_utc": "2026-12-29T18:51:36Z",
     "title": "Oracle stock falls 1.66% as OpenAI cash burn raises deal concerns - scanx.trade",
     "source": "scanx.trade",
@@ -4075,33 +4075,6 @@
     "source": "24/7 Wall St.",
     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ1M5Zk9pTmtlR0RTYUlQNFZidTVIZGwxREZqam5IUXpzRUwydDN4X1V2dWlVZjBFWUlqLUl3cmVuMmluQlFNc2VhZTJzcEN3SFpkOWlRRzNENGNKa2dQSjNfY2djM0J3R0R1eWFFanJlckRIZVIwcjBLNG94RDNjbU9teVVTNWlJZzhXYlEtWjdHRFRWQkU0blhZS0ZRck9ia3owVUZraWctYnZhRkRFTWk2Z0trN1pMNExGSTlvMEVBVlhIWExsaWFOVGlocmVha0F4LXhsLXBkbjEzUlVCWFhua0JjYlFBbnJMTUxLdzRrSXJRVTc0dmxNdmpGdmE1?oc=5",
     "summary": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150? 24/7 Wall St.",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T16:50:00Z",
-    "title": "Oracle’s Larry Ellison and LVMH's Bernard Arnault have lost a combined $169 billion in 2026 - Fortune",
-    "source": "Fortune",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb18yREpabi1mY1ktX0p0OGp2UmdwbTd2UURfNXZFLUNscFJlTDlSdnQ4c3NyQmY4NUtVMmhNUXdZWEUxYkw3Z1hGNzAtbDB2N0J5WDhURDdMdjRtZU96VTVWcTFQYVl5QlJ6bGY1UWlyYTZoWTRSc2JPQ1RRTkJzS1Rab3VlMEY2Wll5b1RFOHNZOExqYXVQc0hfd19ibEpzS0hiVjNBbGpzMzRwZG8tSDVJdjcxWU5fTktEVjk5QUYtV1A2RG9YRUczZjNlR2Z5UUpWX2R2VXJ6MmwtZkdfQnRRVkk?oc=5",
-    "summary": "Oracle’s Larry Ellison and LVMH's Bernard Arnault have lost a combined $169 billion in 2026 Fortune",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T15:38:00Z",
-    "title": "Oracle Stock Is 3 Days From Its Longest Run of Losing Quarters Since the 1986 IPO - 24/7 Wall St.",
-    "source": "24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUhEcnIyWlBwMGhmMmE1V2dwNV81eDY1TjZMNmozV2tlcERSVnZTdnY3WjI4Um9QMW8xbGhBb0J2Mkg5RlVUaC1JMHZlMzdDSjlmeEJJT3EyMXpzQmxtQ2JHMElvZlJXSFRrdGtVdjdSWFpwTzdOWktEVUROeDYtUjRHOHlCNkVURFgtMXk4Q3Etd3dILURtRUROb1lLVFRsV2RLcHRzMGRqZE5tWk1lSGpFdktyWmc3Y3ZVVHZnbjN1TDg?oc=5",
-    "summary": "Oracle Stock Is 3 Days From Its Longest Run of Losing Quarters Since the 1986 IPO 24/7 Wall St.",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T14:23:33Z",
-    "title": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First - TIKR.com",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU0VNVnFCWGFHSjE1cW02SXlNVExST3RXWnEzQXR3cnVFR2ZfbFJfM2xIeEY3SW5HMTQtQWNGZ2U1WlJHaWRsLWFBYnNfQXZYZnJLeXk5Qi05enI3UkJxNWRTOVhmVnJiQmlPWW0yaDQzNlVpWmJZSWhJOWw5dWdIYXFKd1RFcDctVDdKV2IxdjF0dmpzREpnR0FyMnJZM0ZUWUxuclhMLXBqTkpnVmgwc2l3OGdQVU9lWWk5WmtTRVJSR2xBN1ZmcGNEbU1nZlNqdG9PZXctcnZTQ0JPcEtmZl93?oc=5",
-    "summary": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First TIKR.com",
     "feed": "google",
     "tier": 3
    },
@@ -4194,15 +4167,6 @@
     "source": "TipRanks",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3JwMF9jcndvMGxqMnl1UkJHaENXTnVNdGdCNmY3VEFYMGpOVVFIb0U3d2NseEZialczS1h1VGZzdTN4Nmt5VzFqaEJCOGNkNk1WdF80SmpKdFlldm42ZTE5NC1PMDJRRC0xVFNBYjYwRVVSQjhYSm9Wd2l2VDVrNXgxbHpUMTRfVkgwd1NmUXJnTkJsNFVUSVZzSDdmNUVOcm9DM3R3?oc=5",
     "summary": "PepsiCo Stock Gets a Downgrade amid ‘Expanding Adoption of GLP-1 Medications’ TipRanks",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T11:37:14Z",
-    "title": "PepsiCo, Inc. Tokenized Stock (Robinhood) Price in Euro (PEP/EUR): Live Chart & Market Cap - CryptoRank",
-    "source": "CryptoRank",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UQ09RbElUbDRkdmwzallqRG9tZXZ1aWNLekJGbmdPVEhZeG96R2tlVFEzZmpCX2FCOEVIMHVoWnh3TnliSGFmbHJlV1NuX3d3WGdsMlBfTUtHVXg1M1BuTm55UDMtbzZoWTJxdmZhSm9kelE?oc=5",
-    "summary": "PepsiCo, Inc. Tokenized Stock (Robinhood) Price in Euro (PEP/EUR): Live Chart & Market Cap CryptoRank",
     "feed": "google",
     "tier": 3
    },
@@ -4304,6 +4268,15 @@
     "summary": "PepsiCo, Inc. Tokenized Stock (Robinhood) Price in Indian Rupee (PEP/INR): Live Chart & Market Cap CryptoRank",
     "feed": "google",
     "tier": 3
+   },
+   {
+    "time_utc": "2026-12-28T07:39:31Z",
+    "title": "PepsiCo stock gains 2.11% to EUR 133.46 - AD HOC NEWS",
+    "source": "AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjJXUlBFeE1EQzJFUlpqMjZUQnRlRWZsNG9hT1RTNnREUE5zUFRoTWF2UjBzLU5hVDRodmRMM2hXRVJyRjBvcmtxd1ljU216R1RMd2FDQU9lVGp5WU1fOFFqQ3pHQzBJRUtPWEhXbVlaUGRQMG04MUJ0QzJQYVRUWGFQWldWNXBmQWYwQnljTjRhaHNrZnUzRVY5RC1nd01Hc1hscU1pVQ?oc=5",
+    "summary": "PepsiCo stock gains 2.11% to EUR 133.46 AD HOC NEWS",
+    "feed": "google",
+    "tier": 3
    }
   ],
   "SNPS": [
@@ -4391,6 +4364,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-30T01:23:51Z",
+    "title": "Thermo Fisher Scientific Inc. R (TN8.HM) Q1 FY2026 earnings call transcript - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkNDVUQ5OThpWk9TSUFlYV83MUxidnRZNnV2RWp0QjdoclNXeHFpVkVFd2FfMUpuZFdmdk5DZTRxT0pEcjByaGdRVVV6cExrU1dJVnlhR04xcFJseDVtbk1mMHprQlhSZVRONFowVUVWMmZGTFI3ODM4UTJybHZ4WWdyNHhyWE5zTXg4NXQzSjVoUQ?oc=5",
+    "summary": "Thermo Fisher Scientific Inc. R (TN8.HM) Q1 FY2026 earnings call transcript Yahoo Finance",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-29T17:08:44Z",
     "title": "The Call Thermo Fisher Scientific (TMO) Bulls Got Right - Simply Wall St",
     "source": "Simply Wall St",
@@ -4425,15 +4407,6 @@
     "summary": "Thermo Fisher Scientific Inc. (TMO) Financials - The Wall Street Journal WSJ",
     "feed": "google_top",
     "tier": 2
-   },
-   {
-    "time_utc": "2026-12-28T17:33:55Z",
-    "title": "Should Clinical Trial Expansion Require Action From Thermo Fisher Scientific Stock Investors? - Webull",
-    "source": "Webull",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92SU05TDNnUkRXWEJpQVk1dkJ4bDFyRldFVFZ4T3VaWVdBb2dWWm5Ya0xSbDl2OVRraGxmc1pab25KYlZ4bUZwamVxZzI5cWdHWXNnbHhXY2Y?oc=5",
-    "summary": "Should Clinical Trial Expansion Require Action From Thermo Fisher Scientific Stock Investors? Webull",
-    "feed": "google",
-    "tier": 3
    },
    {
     "time_utc": "2026-12-28T14:40:28Z",
@@ -4474,11 +4447,29 @@
   ],
   "TSLA": [
    {
+    "time_utc": "2026-12-30T05:05:08Z",
+    "title": "Elon Musk Gets the Last Laugh? MKBHD Takes Delivery of His $30,000 Tesla Cybercab - Benzinga",
+    "source": "Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMzFtRGlDWVROb2h2TFV6QUV2dmJfSDVObmZlLWI4aGxNX1U2eEU3T0VJYXduTGNCa2hNbnVtVGdNVzVaTnJzdWNCT2o4bnQ5aWRsUGxoVWhNdmdzclNfR3ZKdlU2R2l4WVRmNzFaWThfWTBzUGYyamRMOTdMR2l2ckd0bU5hLUFReVVR?oc=5",
+    "summary": "Elon Musk Gets the Last Laugh? MKBHD Takes Delivery of His $30,000 Tesla Cybercab Benzinga",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-30T04:16:00Z",
     "title": "Cathie Wood’s ARK Invest Sells Tesla Shares as Cybercab Delivery Puts MKBHD’s Head-Shaving Bet Back in Spotlight - Benzinga",
     "source": "Benzinga",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeWkzbEVfVW82ZFBjeFJQbGtKWlpvVWc4Unl5NS03bjJ2aEFDbFZTV2VVbVl4a2dMNzkzMW5xSjlEVHFXSDZxSlJsSTNTc3BxWDdxTjlrRjZQdUpydVh3cjU2bkRWNFFWZXd6cVF3LWlxeC1VekRDTDR4ZzBCS094c3pCSzI1bUdFZGxKdnUzSEdhUFhyVmZXaFNqU1E5STJvNkw4dEtESW1uVFk1bnpacDdSQ1R3N2NUaVN3b2lSbndRMXVsblB3RDNVTlA4bE1Qb0lPNmZTR2JPbWlJUXZuUjFjenM4cDV3dS0zSGc3ZnNpaGd2SmFaNDAtZw?oc=5",
     "summary": "Cathie Wood’s ARK Invest Sells Tesla Shares as Cybercab Delivery Puts MKBHD’s Head-Shaving Bet Back in Spotlight Benzinga",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-30T04:00:00Z",
+    "title": "Tesla Stock (TSLA) Falls 0.4% for 3rd Straight Session (Dec 29) - Gotrade",
+    "source": "Gotrade",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kcXhjYTBFa2d1T3dJU2czWUJsYXd5azRxbkNCQk4yODkyMWc2VlpXakFNZG11bVZYZHZOUEpKOXM0bWNUbUR0NVBpWkZmYlJweHR5b1BIZ1ozMXBHd0ZvT0NLenIzSFdPN2lHWlZNa0RONlQzMnRCQ3lXNUlVUDg?oc=5",
+    "summary": "Tesla Stock (TSLA) Falls 0.4% for 3rd Straight Session (Dec 29) Gotrade",
     "feed": "google",
     "tier": 3
    },
@@ -4551,24 +4542,6 @@
     "source": "GuruFocus",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYmpGRkUzOVh2MEhEYVlSaXItVENGWXdFclNrNGpDa0xaOEMxWl9qT3E3UlZ6NVBBajRUMjRHZ3ZwdXcydkpqQVg4TVphU1ZkR3E3MGF5bTREUmxDc2d4UDkzR05zZ0szYXV2TlVDNGc4Q09ScFJEQVlYWTBSbC1ENmU2TTVBWnNDYnVYY3VRcGtKbHBKVW1iSEg3aGpZdUlmQjcwODhBRmtweW1MTC1tUk5CS3FUNFowb1Z3WWRRQV9rRUJPZ3Z6cU9pSTJWbTVGMlFISzdxaWxBVklLdXZqcUVGajZKTnFqSXdxSmQyNG9COGNoNjFkNV9fbnpUR21NbEV5YkFlb2lBanphTHAtSlpyaXhRbHNiZ0c2bzlpQXpuVXEyTFhLakExTG5TWmtkeE9TekhYUllUeWZwRHBJWA?oc=5",
     "summary": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles GuruFocus",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T20:21:24Z",
-    "title": "Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk - TradingView",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOUg3UTZMMUtpZ2VrWW5TekhFWlNyTUVxamVhT3lTQkdkLUU2S0J0bktNemRsV0ZjY2JESVdZYWw2QTZtRmRUbGU2M3djZG8zbmdDRzlxQjdsVmVYRFRkSlRyOUc3SmRjR3BzeVZFdHpCVHU4aVN6WnFqaHg2Y3lPRWQ1aGFFeGFLdHBwTDlTLWxtRXNTZWl0OExhVHU3SUdEX29ER1NYeGRxOVZjSXJHLWhVRVhWdENpaGc?oc=5",
-    "summary": "Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk TradingView",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T20:16:01Z",
-    "title": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today - The Motley Fool",
-    "source": "The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSlUzLW5CYnBmRk1NTEUxX2RlOGxZY0VkQ1o5S25iRmYzdjFOblo2aE5MM2l2MWpuNWhqUkZRd2ppSzJ0TXg5UmRfVm9XUURlTlFlMGh6UlRFcW9XTHFaYVBSUWw1Q0t1RzhLbFFFRlRyakZBeHFzTkpaRmxRN0trbzBHam1COU1IbUlueGZXM29kR2trSTJYRmpoXzdWZzJWNnU4dVBKYWhXQkZwZFZuNWlsVm9yQ2xVb2Jma2htblI0dw?oc=5",
-    "summary": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today The Motley Fool",
     "feed": "google",
     "tier": 3
    },
@@ -4655,6 +4628,15 @@
    }
   ],
   "TSM": [
+   {
+    "time_utc": "2026-12-30T04:00:00Z",
+    "title": "Why Is TSMC Stock Down? TSM Falls 1.6% as Chip Stocks Slide (Dec 29) - Gotrade",
+    "source": "Gotrade",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRWVmb3V1emhFSmJuLVpYQjl0THB2bkY4NHIwX1p5VzNhMWtoUDUwS1RyY3dlLTdaSmxQNnN1bnVOU3dOYWtJem5sZ2s5eGlYdnZNRUYyeDE1SS1jWVhrMXhGMG5QaU9FanN0SnNxNmRCdWc4TjN2T0NoMmQ?oc=5",
+    "summary": "Why Is TSMC Stock Down? TSM Falls 1.6% as Chip Stocks Slide (Dec 29) Gotrade",
+    "feed": "google",
+    "tier": 3
+   },
    {
     "time_utc": "2026-12-30T01:00:00Z",
     "title": "Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M - TradingView",
@@ -4825,15 +4807,6 @@
     "summary": "NVDA vs. TSMC: Cathie Wood Favors One AI Chip Stock Heading into 2027. Which One Has More Upside? TipRanks",
     "feed": "google",
     "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T03:52:00Z",
-    "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders - Yahoo Finance",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWi1BNWpKWWVzdzJyWGVtMDgyZEp4MjFlT0JZWHl6MEhnNjZaYXZGSkFlT2taY3RYc2hXM0tfcWRTbzlLVVlGaDhiMVVKUE1sU1RSWUhKaWYyUzlOU0hzUXVsOFV6QWVQdGlVQUFHSlI0d1VYN1RUN1dfUDBtaXUwRERyOFBxSGZoOFNyQnF1eG1lYU0?oc=5",
-    "summary": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders Yahoo Finance",
-    "feed": "google",
-    "tier": 3
    }
   ],
   "UNH": [
@@ -4847,6 +4820,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-29T20:51:40Z",
+    "title": "ETFs Investing in UnitedHealth Group Incorporated (GEM) Stocks - TradingView",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xZGo3NG1BWENnTmpISWluVWg4elpZN3RTMFc4UkJSOWNZRUFaVjBKMGhNR3d6OVZPSUdPRXM3X0lHdWM5SnNRYnZobkVHanNyRmIyMGpNOUM3S3lpMFV3V01kSXpQZw?oc=5",
+    "summary": "ETFs Investing in UnitedHealth Group Incorporated (GEM) Stocks TradingView",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-29T18:38:55Z",
     "title": "UnitedHealth offers up to $30 a share for Surgery Partners, challenging HealthSpan deal - JournalArta",
     "source": "JournalArta",
@@ -4854,15 +4836,6 @@
     "summary": "UnitedHealth offers up to $30 a share for Surgery Partners, challenging HealthSpan deal JournalArta",
     "feed": "google",
     "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T16:05:00Z",
-    "title": "UnitedHealth Group Inc. (UNH) Financials - The Wall Street Journal - WSJ",
-    "source": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1prNU1SUzFUdkZKazFHNnRQSl9rUXdLaWYwbWFnYTlkajJfSUJaUzdZUEg4VXFsTXB0YXZDVzdOUDdGZFFzT193VXgzeWJFY3JyajZUcWMwZ21kbm5CM0k3Y0dwOGhTbm44aVlsSlYzY3cwMlZiVE5paVZpb05mc0NSelJVZw?oc=5",
-    "summary": "UnitedHealth Group Inc. (UNH) Financials - The Wall Street Journal WSJ",
-    "feed": "google_top",
-    "tier": 2
    },
    {
     "time_utc": "2026-12-29T14:44:03Z",
@@ -4915,15 +4888,6 @@
     "source": "kalkine.com",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWJkOGtyOThacklsdlUydENPNTVrVm0xM0FoM3ZMN0pPUkUzVU9CUUxjcHlTeVBRa3hIM3FxT01lSDVfNkZtUnVwRy1idnp2ZF9sTmtmNzF4bGtCdm10RjR4MGpLN0FyeVFjS0s0RXN4Q2xyR3hRX0V0cUd1SktWRTJFcWZQODEtUzlGcURqMEFVTm9xVnF0RXRxTnF4ZmZjMHFiRXo5UGh3N0RCNXFla1VpX3VfSkdhMFU0UE5WeklLT0pIbjVTZXlfSEQ?oc=5",
     "summary": "Why UnitedHealth Group (NYSE:UNH) Climbed on the S&P 500 as the Health Insurer Drew Defensive Buying kalkine.com",
-    "feed": "google",
-    "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T11:25:00Z",
-    "title": "How a 28 Dollar per Share Proposal for Surgery Partners Keeps UnitedHealth Group (NYSE:UNH) in Headlines - kalkine.com",
-    "source": "kalkine.com",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOHlGd1c2ZVNRb1F6MUFzdkNpWmpqVlJFREhGTHpVNzc0VHlQUlN1TmloSkhEXzJ6ZU1tX0hEX0I2RU1KMEZhU0xHUGZ6MEUwNkhxOGRMQXp5ekRxRnVRanBRZWI0djBSRWQ3TmZVcHAwX0Ntc0Qtb2RrS2JWZG1PdjJZT1IyaFlVNV94ZF9NSW96c3dINUVKcmNsTUtueFJwNHZ6VTIwbzBYamVEdW5STEhhTVRLbmRyTWFSN1FzMm5salNvd0xROUx4ejdhakZCZWVR?oc=5",
-    "summary": "How a 28 Dollar per Share Proposal for Surgery Partners Keeps UnitedHealth Group (NYSE:UNH) in Headlines kalkine.com",
     "feed": "google",
     "tier": 3
    },
@@ -4987,6 +4951,15 @@
     "source": "StockTitan",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDc4TXlsaWxKX2FJNjJoaUN5T2FJam03VlFJLVhuMGxsVUdkVHlzczZnNWdiTFk0WlV3QVNSQl9aaWhoT0xGZkpIYkoxdWdpRkdiRldIMnB1cWZ2MzdxV2h1aVBQdTA2RXVhRHBlTnR1YVRyRGl6eDFTdk9rQ0QydUpnazhEYkJreXJnVEljazh3Z2cydlVXendZbUFyVUZWQm5PbEIzbEVJQ3FUQlc5Y28yUlczUQ?oc=5",
     "summary": "UnitedHealth Group Director Garcia Gets Quarterly Stock Grant StockTitan",
+    "feed": "google",
+    "tier": 3
+   },
+   {
+    "time_utc": "2026-12-28T23:29:17Z",
+    "title": "UnitedHealth And Surgery Partners: The Surgery That May Heal UnitedHealth (Upgrade) (UNH) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXZvOUYydzJKTlJCbzVtbHprRVJEejdiM09SRVN6aUFwQkZWWl8xRDRsRTA3Uk5DMXM3VTcyZjZpUzZMU19pcEdkYTBYeHkwZkVwSFRuRHZnVVZxZTQwUzNQcG9TVmd6WUh5RXkxS18zdVdrY2pzWVZrZW03Ykh6SDdlcm9LaVRGMW5qYi1nU1hnc2hwWHNudlhiVVhYa3hmZzdiTWh2SERBb2xGQnBLaHlQWER1VXZLYkhfR3hB?oc=5",
+    "summary": "UnitedHealth And Surgery Partners: The Surgery That May Heal UnitedHealth (Upgrade) (UNH) Seeking Alpha",
     "feed": "google",
     "tier": 3
    },
@@ -5202,6 +5175,15 @@
   ],
   "VRT": [
    {
+    "time_utc": "2026-12-30T05:39:36Z",
+    "title": "Vertiv Holdings Co Tokenized Stock (Coinbase): Funding, Investors, Team and Key Events - CryptoRank",
+    "source": "CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DQnA4QnlTeldrUnBYLXB1X19YWjlDOWNNVTFsRHVIMDg5YjNfRlkwb19WRmo4cFpSWHBQT3hIZlJ6M3VnVGppUGpST2hMTGVzVk5UTkpXRk9Dc0g3dmdKbzdnanJqZWx6cEZHaEFGLXZOMTd2Q3dmNERJaw?oc=5",
+    "summary": "Vertiv Holdings Co Tokenized Stock (Coinbase): Funding, Investors, Team and Key Events CryptoRank",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-30T03:12:05Z",
     "title": "What’s Behind Vertiv Holdings Co (VRT) Stock’s Latest Move? - Simply Wall St",
     "source": "Simply Wall St",
@@ -5245,15 +5227,6 @@
     "summary": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative Yahoo Finance",
     "feed": "google",
     "tier": 3
-   },
-   {
-    "time_utc": "2026-12-29T18:33:00Z",
-    "title": "VRT.MX | Vertiv Holdings Co. Financial Statements - WSJ",
-    "source": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiXzhUREJiVklZa2hNZUZJYkpLLXctQjZ6ejBtVmZ6VUE1eXhhRkkyOGIxX2l4YTFvNWRWeGpwcjZvTWxfc0p3NTdVUDA0NklHdHRMTndaeUdBTkVrMnVfR2x4UFJnNDZVWUc1SEFR?oc=5",
-    "summary": "VRT.MX | Vertiv Holdings Co. Financial Statements WSJ",
-    "feed": "google_top",
-    "tier": 2
    },
    {
     "time_utc": "2026-12-29T16:05:00Z",
@@ -5611,6 +5584,15 @@
     "tier": 3
    },
    {
+    "time_utc": "2026-12-29T18:23:00Z",
+    "title": "Cuba Strike Fallout: Of Exxon Mobil (NYSE:XOM), Equinor (NYSE:EQNR), Freeport-McMoRan (NYSE:FCX) and Southern Copper (NYSE:SCCO), Which of These Top 4 Stood Firmest? - Kalkine",
+    "source": "Kalkine",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOXByTUZpVUZ3RzAtY2YtcmgxRXBHOGo3Ul9TVHpiQVc5LTZzQmtlQUpGeXdrS2ZwenB0cUNTSlFFNm8tVGU0Zm4tay0xQS1BYUNiQkFFUnMzZkFyS0NVWW9oZGY0OGx2bnJvOW0zT3lLSmFTajViUEpJSkpCTmpobDNJTEMzNXphRl9tMUt3cjBteUxubk9USTYwdXNkX2RiRlVSeHRNNUdLdEJrdzd5S096eXZjWEtfZ0lXbGlGcTVoVWJGOWM1NlV2LV93aWF2TkYyNlpYOGYyX3BTcVJqUUUtOVB5MVRYVU96eGxsRUdYbEppckxJQ2NZT2x4dGVRZEV0cUp4T2ZGa1QxY3hYbg?oc=5",
+    "summary": "Cuba Strike Fallout: Of Exxon Mobil (NYSE:XOM), Equinor (NYSE:EQNR), Freeport-McMoRan (NYSE:FCX) and Southern Copper (NYSE:SCCO), Which of These Top 4 Stood Firmest? Kalkine",
+    "feed": "google",
+    "tier": 3
+   },
+   {
     "time_utc": "2026-12-29T18:20:00Z",
     "title": "How Did Exxon Mobil (NYSE:XOM) Manage a 0.7% Gain While Oil's Cuba Jump Faded? - kalkine.ca",
     "source": "kalkine.ca",
@@ -5719,15 +5701,6 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-29T02:20:00Z",
-    "title": "Exxon Mobil rekor kâra yaklaşmaya hazırlanıyor - Borsatek",
-    "source": "Borsatek",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QaWtTUmhiZHhSZmRZNzh1OFFXamZMUDQzdU1fblZrTkdDTWhoalJaOWpnX3BBYk9kNjdMQnU0OFhpdnBGZWZSLUoyd0xMODh0UzZRY0VpZUNaN0w3RmxQSE5zRnZFTlZhcE1iVw?oc=5",
-    "summary": "Exxon Mobil rekor kâra yaklaşmaya hazırlanıyor Borsatek",
-    "feed": "google",
-    "tier": 3
-   },
-   {
     "time_utc": "2026-12-28T18:57:50Z",
     "title": "Exxon Mobil Corporation (LSE: 0R1M) Stock Price, News & Analysis - kalkine.ca",
     "source": "kalkine.ca",
@@ -5737,25 +5710,16 @@
     "tier": 3
    },
    {
-    "time_utc": "2026-12-28T14:57:25Z",
-    "title": "Exxon Is Up 30.6% in 2026. Its 2027 Growth Plan Assumes the Strait of Hormuz Stays Open - TIKR.com",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3pESWJZdldKeGd6VUQ0YTBRLUE0YjRjZTNZOFBCYVdRRXdJaEpWcUNnaXVyS09qaTJ5bEp0a0dEQUk5RzZKRUJ1YjkwaktKZ0JyNGYxLU1NY2pDemlEcDUyZmZ5VXdFMGFDYlpZNVIwRzBCZUhQYWpuX1ljaUhueC1SaUlTNUo3bWIwakJiSDc4XzFvYnEwaDJFaWxNRlVEQVhXX18tVzk4NHo4T0oyNw?oc=5",
-    "summary": "Exxon Is Up 30.6% in 2026. Its 2027 Growth Plan Assumes the Strait of Hormuz Stays Open TIKR.com",
+    "time_utc": "2026-12-28T17:11:53Z",
+    "title": "Jefferson County to vote on 90% tax break for Exxon Mobil diesel expansion - NewsBreak: Local News & Alerts",
+    "source": "NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZEdNNnRmSWhFaGl1aC1yVV83aTFiZ2FBX1VSN0RoeFZQS0ZSaTBWejl5UTZFRy1ZRzlkeGUzMHA2Q0pGZXZrbzZEQXFmTFFCUGt3bERMOHlUN28tT2Q5UzVhYWJVM3BCNXg5QzctOFV1TkhrUTlIOWNiZE1PRWttdXlULWk1YzlERlVOMEVlSVR2cjRuem56am04RW9sVnJMaVJBRklJc2xmNmw1a3kyWTA2Q3V2QmdKXy1DWXBlZlRqN204TVJ2M1hn?oc=5",
+    "summary": "Jefferson County to vote on 90% tax break for Exxon Mobil diesel expansion NewsBreak: Local News & Alerts",
     "feed": "google",
     "tier": 3
    }
   ],
   "XYL": [
-   {
-    "time_utc": "2026-12-29T18:39:17Z",
-    "title": "Xylem Inc. (GEM) Statistics – EURONEXT:1XYL - TradingView",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNNcGphR0NaMHJtSVAyT0pUSlhGMWw3ZmdET0tlNG9PMXNVRVlwVmVSQ2xwbDJGWWVvSWI1UDh6ZGEtY19INUh0VTY3QjFjWGlNcy1JR1liNHRhaWUzYmx0MThxVUpweTlOZmxxazJSQjJpelJvVWNBRHJIcXRtNnMwVThWZTY1bldZ?oc=5",
-    "summary": "Xylem Inc. (GEM) Statistics – EURONEXT:1XYL TradingView",
-    "feed": "google",
-    "tier": 3
-   },
    {
     "time_utc": "2026-12-28T17:50:00Z",
     "title": "Xylem Inc. - WSJ",
@@ -5773,15 +5737,6 @@
     "summary": "Xylem Inc. (XYL) Historical Prices - The Wall Street Journal WSJ",
     "feed": "google_top",
     "tier": 2
-   },
-   {
-    "time_utc": "2026-12-28T14:47:04Z",
-    "title": "Why Xylem (XYL) Fell Even As Profit Rose - Webull",
-    "source": "Webull",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0bDF3Vy1hT3pHVmJHOUpDTmstX0wwR3dhVnQ5eFp2TDYxM0ZuZDYyaGhoeFdRcUVCLU9qcUpNckpfbEJhSC05WXRZSVpoVGRkREdlWnk3NTM?oc=5",
-    "summary": "Why Xylem (XYL) Fell Even As Profit Rose Webull",
-    "feed": "google",
-    "tier": 3
    }
   ]
  },
@@ -5805,5 +5760,5 @@
  "disabled_feeds": [
   "yahoo"
  ],
- "runtime_s": 59.9
+ "runtime_s": 66.1
 }
